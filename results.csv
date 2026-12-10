@@ -1,0 +1,6 @@
+model,MAE_usd,median_%_error,R2
+Linear regression from scratch,2173,7.3,0.906
+Linear regression (Ridge),2241,8.4,0.897
+Random forest (200 trees),2509,10.2,0.918
+Decision tree (depth 8),4539,17.7,0.798
+Baseline (mean price),11866,62.8,-0.106
