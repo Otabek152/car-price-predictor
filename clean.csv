@@ -1,473 +1,997 @@
-brand_model,year,mileage_km,fuel,transmission,price_usd,source,date_collected
-cobalt,2023,28500,petrol,automatic,9950,avtoelon,12/10/2026
-lacetti,2012,320000,gas,manual,4200,avtoelon,12/10/2026
-captiva,2012,107000,gas,automatic,9800,avtoelon,12/10/2026
-onix,2024,13000,petrol,automatic,13000,avtoelon,12/10/2026
-epica,2010,190000,gas,automatic,7920,avtoelon,12/10/2026
-spark,2014,473000,gas,manual,4500,avtoelon,12/10/2026
-lacetti,2023,145000,petrol,manual,9500,avtoelon,12/10/2026
-spark,2022,29000,petrol,automatic,8100,avtoelon,12/10/2026
-labo,2022,102000,gas,manual,5700,avtoelon,12/10/2026
-damas,2024,90000,gas,manual,5000,avtoelon,12/10/2026
-spark,2013,268000,gas,manual,4900,avtoelon,12/10/2026
-tracker,2025,30000,petrol,automatic,16500,avtoelon,12/10/2026
-cobalt,2025,28000,petrol,automatic,12000,avtoelon,12/10/2026
-cobalt,2018,165000,gas,manual,8500,avtoelon,12/10/2026
-cobalt,2020,141411,petrol,manual,9503,avtoelon,12/10/2026
-cobalt,2022,76000,petrol,automatic,9500,avtoelon,12/10/2026
-cobalt,2024,60000,gas,automatic,11000,avtoelon,12/10/2026
-cobalt,2026,36000,petrol,automatic,12200,avtoelon,12/10/2026
-cobalt,2021,44000,petrol,automatic,10000,avtoelon,12/10/2026
-cobalt,2023,136000,petrol,automatic,9000,avtoelon,12/10/2026
-cobalt,2019,83000,petrol,manual,9000,avtoelon,12/10/2026
-cobalt,2020,93000,petrol,automatic,8600,avtoelon,12/10/2026
-cobalt,2013,244000,petrol,manual,5371,avtoelon,12/10/2026
-cobalt,2020,113000,petrol,manual,8027,avtoelon,12/10/2026
-cobalt,2024,32000,petrol,automatic,10344,avtoelon,12/10/2026
-cobalt,2013,8500,petrol,manual,11500,avtoelon,12/10/2026
-cobalt,2015,182000,petrol,manual,7487,avtoelon,12/10/2026
-cobalt,2021,74000,gas,automatic,8500,avtoelon,12/10/2026
-cobalt,2020,36000,gas,automatic,9800,avtoelon,12/10/2026
-cobalt,2019,57000,gas,automatic,8300,avtoelon,12/10/2026
-cobalt,2020,91500,gas,automatic,8300,avtoelon,12/10/2026
-cobalt,2024,42000,gas,automatic,9500,avtoelon,12/10/2026
-cobalt,2026,6000,gas,automatic,11500,avtoelon,12/10/2026
-cobalt,2014,324000,gas,manual,5900,avtoelon,12/10/2026
-cobalt,2023,10000,petrol,automatic,10830,avtoelon,12/10/2026
-cobalt,2022,92679,petrol,automatic,9517,avtoelon,12/10/2026
-cobalt,2024,157000,petrol,automatic,10000,avtoelon,12/10/2026
-cobalt,2026,1500,petrol,automatic,12868,avtoelon,12/10/2026
-cobalt,2024,12500,petrol,automatic,10600,avtoelon,12/10/2026
-cobalt,2024,63000,petrol,automatic,9500,avtoelon,12/10/2026
-cobalt,2024,20000,petrol,automatic,10510,avtoelon,12/10/2026
-cobalt,2022,46000,petrol,automatic,11000,avtoelon,12/10/2026
-cobalt,2024,43000,petrol,automatic,9930,avtoelon,12/10/2026
-cobalt,2024,68000,petrol,automatic,10500,avtoelon,12/10/2026
-cobalt,2021,86000,petrol,automatic,9600,avtoelon,12/10/2026
-cobalt,2025,36000,petrol,automatic,11487,avtoelon,12/10/2026
-cobalt,2023,55000,petrol,automatic,9800,avtoelon,12/10/2026
-cobalt,2021,50000,petrol,manual,10000,avtoelon,12/10/2026
-cobalt,2020,90000,petrol,manual,8677,avtoelon,12/10/2026
-cobalt,2020,76000,petrol,manual,9255,avtoelon,12/10/2026
-cobalt,2021,76000,petrol,manual,9586,avtoelon,12/10/2026
-cobalt,2023,83000,gas,manual,9503,avtoelon,12/10/2026
-cobalt,2025,4000,petrol,automatic,11500,avtoelon,12/10/2026
-cobalt,2020,220000,gas,automatic,7024,avtoelon,12/10/2026
-spark,2021,67000,petrol,automatic,8000,avtoelon,12/10/2026
-spark,2022,75000,gas,automatic,8200,avtoelon,12/10/2026
-spark,2020,116000,petrol,automatic,6600,avtoelon,12/10/2026
-spark,2015,70000,petrol,automatic,5800,avtoelon,12/10/2026
-spark,2016,366000,petrol,manual,5700,avtoelon,12/10/2026
-spark,2013,400000,petrol,manual,4300,avtoelon,12/10/2026
-spark,2022,33000,petrol,automatic,8850,avtoelon,12/10/2026
-spark,2019,180000,gas,automatic,7800,avtoelon,12/10/2026
-spark,2020,58000,petrol,automatic,8200,avtoelon,12/10/2026
-spark,2018,205000,petrol,automatic,7000,avtoelon,12/10/2026
-spark,2015,173300,petrol,automatic,5500,avtoelon,12/10/2026
-spark,2016,99000,gas,manual,5800,avtoelon,12/10/2026
-spark,2020,132000,petrol,manual,5999,avtoelon,12/10/2026
-spark,2015,150000,petrol,manual,5800,avtoelon,12/10/2026
-spark,2020,61000,gas,automatic,6500,avtoelon,12/10/2026
-spark,2019,127000,gas,manual,5800,avtoelon,12/10/2026
-spark,2020,108000,gas,manual,6200,avtoelon,12/10/2026
-spark,2019,109000,gas,automatic,7600,avtoelon,12/10/2026
-spark,2020,51276,gas,manual,6950,avtoelon,12/10/2026
-spark,2015,148000,gas,manual,5500,avtoelon,12/10/2026
-labo,2025,47,gas,manual,11404,avtoelon,12/10/2026
-labo,2022,115000,gas,manual,7200,avtoelon,12/10/2026
-labo,2008,370000,gas,manual,4500,avtoelon,12/10/2026
-labo,2016,200000,gas,manual,3900,avtoelon,12/10/2026
-labo,2026,15000,gas,manual,8000,avtoelon,12/10/2026
-labo,2024,37000,gas,manual,7024,avtoelon,12/10/2026
-labo,2026,5000,gas,manual,7800,avtoelon,12/10/2026
-labo,2025,4000,gas,manual,7900,avtoelon,12/10/2026
-labo,2023,80,gas,manual,5300,avtoelon,12/10/2026
-labo,2023,72000,gas,manual,7603,avtoelon,12/10/2026
-labo,2025,1500,gas,manual,7000,avtoelon,12/10/2026
-labo,2012,400000,gas,manual,3900,avtoelon,12/10/2026
-labo,2022,57000,gas,manual,5800,avtoelon,12/10/2026
-labo,2018,290000,gas,manual,5500,avtoelon,12/10/2026
-labo,2025,16000,gas,manual,8264,avtoelon,12/10/2026
-labo,2025,39000,gas,manual,8264,avtoelon,12/10/2026
-labo,2023,42000,gas,manual,6800,avtoelon,12/10/2026
-labo,2022,247000,gas,manual,5800,avtoelon,12/10/2026
-labo,2025,14500,petrol,manual,8000,avtoelon,12/10/2026
-labo,2025,15600,gas,manual,7500,avtoelon,12/10/2026
-labo,2025,22000,gas,manual,7800,avtoelon,12/10/2026
-labo,2024,87000,gas,manual,6300,avtoelon,12/10/2026
-labo,2024,34000,gas,manual,7000,avtoelon,12/10/2026
-labo,2024,107000,gas,manual,9090,avtoelon,12/10/2026
-labo,2026,7500,gas,manual,8200,avtoelon,12/10/2026
-labo,2024,59000,gas,manual,7600,avtoelon,12/10/2026
-labo,2023,73000,gas,manual,6000,avtoelon,12/10/2026
-labo,2025,58500,gas,manual,6700,avtoelon,12/10/2026
-labo,2026,6300,gas,manual,8000,avtoelon,12/10/2026
-labo,2025,31000,gas,manual,7900,avtoelon,12/10/2026
-labo,2006,274000,gas,manual,3000,avtoelon,12/10/2026
-labo,2025,25000,gas,manual,7000,avtoelon,12/10/2026
-labo,2024,51000,gas,manual,7700,avtoelon,12/10/2026
-spark,2013,270000,petrol,manual,4800,avtoelon,12/10/2026
-spark,2020,116000,petrol,automatic,7500,avtoelon,12/10/2026
-spark,2022,33000,petrol,automatic,9000,avtoelon,12/10/2026
-spark,2023,140000,petrol,manual,7000,avtoelon,12/10/2026
-spark,2019,166000,petrol,manual,5785,avtoelon,12/10/2026
-spark,2017,215000,gas,automatic,6700,avtoelon,12/10/2026
-spark,2014,351700,petrol,manual,3719,avtoelon,12/10/2026
-spark,2019,114000,petrol,manual,5500,avtoelon,12/10/2026
-spark,2017,93000,petrol,automatic,6500,avtoelon,12/10/2026
-spark,2022,48000,petrol,automatic,8800,avtoelon,12/10/2026
-spark,2019,180000,petrol,manual,6500,avtoelon,12/10/2026
-spark,2020,82600,petrol,automatic,7500,avtoelon,12/10/2026
-spark,2018,42000,petrol,manual,6450,avtoelon,12/10/2026
-spark,2014,442000,petrol,manual,4600,avtoelon,12/10/2026
-spark,2021,91000,gas,automatic,7400,avtoelon,12/10/2026
-spark,2022,45000,petrol,automatic,7851,avtoelon,12/10/2026
-spark,2022,63000,petrol,automatic,8100,avtoelon,12/10/2026
-spark,2019,240000,gas,manual,6000,avtoelon,12/10/2026
-spark,2011,400000,petrol,manual,4600,avtoelon,12/10/2026
-spark,2020,104000,petrol,manual,6000,avtoelon,12/10/2026
-gentra,2023,145000,petrol,manual,9500,avtoelon,12/10/2026
-gentra,2016,197150,gas,automatic,6800,avtoelon,12/10/2026
-gentra,2019,212000,gas,automatic,9500,avtoelon,12/10/2026
-gentra,2022,130000,petrol,manual,8150,avtoelon,12/10/2026
-gentra,2020,63000,petrol,automatic,10600,avtoelon,12/10/2026
-gentra,2022,67000,petrol,automatic,11000,avtoelon,12/10/2026
-gentra,2021,113500,petrol,automatic,9500,avtoelon,12/10/2026
-gentra,2020,125000,gas,automatic,8700,avtoelon,12/10/2026
-gentra,2019,207000,petrol,automatic,8000,avtoelon,12/10/2026
-gentra,2023,69000,petrol,automatic,12500,avtoelon,12/10/2026
-gentra,2023,26000,petrol,manual,10500,avtoelon,12/10/2026
-gentra,2023,61000,petrol,manual,9600,avtoelon,12/10/2026
-gentra,2022,106000,petrol,manual,10500,avtoelon,12/10/2026
-gentra,2021,66129,petrol,manual,9090,avtoelon,12/10/2026
-gentra,2023,61000,petrol,automatic,10800,avtoelon,12/10/2026
-gentra,2020,131000,petrol,automatic,10200,avtoelon,12/10/2026
-gentra,2015,173000,petrol,automatic,6000,avtoelon,12/10/2026
-gentra,2014,299000,petrol,automatic,6600,avtoelon,12/10/2026
-gentra,2022,55000,petrol,manual,9500,avtoelon,12/10/2026
-gentra,2019,105000,gas,manual,7437,avtoelon,12/10/2026
-gentra,2019,82000,petrol,automatic,9000,avtoelon,12/10/2026
-gentra,2023,41000,gas,automatic,13139,avtoelon,12/10/2026
-gentra,2020,120000,petrol,automatic,8500,avtoelon,12/10/2026
-gentra,2019,114800,petrol,automatic,7500,avtoelon,12/10/2026
-gentra,2023,116000,gas,automatic,10500,avtoelon,12/10/2026
-gentra,2023,80000,petrol,automatic,10900,avtoelon,12/10/2026
-gentra,2020,160000,petrol,automatic,9800,avtoelon,12/10/2026
-gentra,2023,52000,petrol,automatic,13000,avtoelon,12/10/2026
-gentra,2022,4100,petrol,manual,10800,avtoelon,12/10/2026
-gentra,2018,103000,petrol,automatic,8700,avtoelon,12/10/2026
-gentra,2021,120000,petrol,automatic,9300,avtoelon,12/10/2026
-gentra,2022,77000,petrol,automatic,10350,avtoelon,12/10/2026
-gentra,2022,110000,gas,manual,8600,avtoelon,12/10/2026
-gentra,2022,25700,petrol,manual,11000,avtoelon,12/10/2026
-gentra,2021,163000,petrol,automatic,11000,avtoelon,12/10/2026
-gentra,2019,235000,gas,manual,8500,avtoelon,12/10/2026
-gentra,2023,29000,petrol,automatic,12809,avtoelon,12/10/2026
-gentra,2023,47000,petrol,automatic,12500,avtoelon,12/10/2026
-gentra,2015,300000,petrol,manual,4700,avtoelon,12/10/2026
-gentra,2023,100000,gas,manual,10743,avtoelon,12/10/2026
-damas,2025,28000,gas,manual,6300,avtoelon,12/10/2026
-damas,2021,213000,gas,manual,4500,avtoelon,12/10/2026
-damas,2024,55,gas,manual,7851,avtoelon,12/10/2026
-damas,2026,50000,gas,manual,7100,avtoelon,12/10/2026
-damas,2025,9600,petrol,manual,6600,avtoelon,12/10/2026
-damas,2016,288000,gas,manual,2000,avtoelon,12/10/2026
-damas,2025,26850,petrol,manual,5750,avtoelon,12/10/2026
-damas,2025,786,petrol,manual,7000,avtoelon,12/10/2026
-damas,2024,53000,gas,manual,5800,avtoelon,12/10/2026
-damas,2026,14000,gas,manual,7000,avtoelon,12/10/2026
-damas,2013,300000,gas,manual,2892,avtoelon,12/10/2026
-damas,2025,3700,gas,manual,6800,avtoelon,12/10/2026
-damas,2016,177000,gas,manual,3750,avtoelon,12/10/2026
-damas,2025,32000,gas,manual,6300,avtoelon,12/10/2026
-damas,2016,196000,gas,manual,3300,avtoelon,12/10/2026
-damas,2025,42000,gas,manual,5500,avtoelon,12/10/2026
-damas,2026,4000,gas,manual,7200,avtoelon,12/10/2026
-damas,2025,34000,gas,manual,6050,avtoelon,12/10/2026
-damas,2024,146000,gas,manual,5200,avtoelon,12/10/2026
-damas,2019,108000,gas,manual,4800,avtoelon,12/10/2026
-damas,2023,100000,gas,manual,5400,avtoelon,12/10/2026
-damas,2021,108000,gas,manual,4958,avtoelon,12/10/2026
-damas,2024,85000,gas,manual,5800,avtoelon,12/10/2026
-damas,2023,48000,gas,manual,5600,avtoelon,12/10/2026
-damas,2022,38000,petrol,manual,5000,avtoelon,12/10/2026
-damas,2025,25000,gas,manual,5500,avtoelon,12/10/2026
-damas,2023,125000,gas,manual,4297,avtoelon,12/10/2026
-damas,2025,3000,petrol,manual,7600,avtoelon,12/10/2026
-damas,2022,95700,gas,manual,5000,avtoelon,12/10/2026
-damas,2024,41000,gas,manual,5371,avtoelon,12/10/2026
-damas,2025,32000,gas,manual,6500,avtoelon,12/10/2026
-damas,2018,193000,gas,manual,3600,avtoelon,12/10/2026
-damas,2025,41000,gas,manual,6500,avtoelon,12/10/2026
-damas,2024,22000,gas,manual,5100,avtoelon,12/10/2026
-damas,1998,111111,gas,manual,1322,avtoelon,12/10/2026
-damas,2003,406000,gas,manual,1818,avtoelon,12/10/2026
-damas,2023,36000,gas,manual,6000,avtoelon,12/10/2026
-damas,2020,107000,gas,manual,4350,avtoelon,12/10/2026
-nexia 3,2018,120000,petrol,manual,6776,avtoelon,12/10/2026
-nexia 3,2019,99500,petrol,manual,6611,avtoelon,12/10/2026
-nexia 3,2022,49000,petrol,manual,7400,avtoelon,12/10/2026
-nexia 3,2020,204000,petrol,automatic,7500,avtoelon,12/10/2026
-nexia 3,2017,93600,petrol,automatic,6700,avtoelon,12/10/2026
-nexia 3,2017,133000,gas,automatic,6500,avtoelon,12/10/2026
-nexia 3,2017,250000,petrol,automatic,6200,avtoelon,12/10/2026
-nexia 3,2022,74000,gas,automatic,8500,avtoelon,12/10/2026
-nexia 3,2022,81000,gas,automatic,8500,avtoelon,12/10/2026
-nexia 3,2019,100300,petrol,manual,6611,avtoelon,12/10/2026
-nexia 3,2019,286000,petrol,manual,6000,avtoelon,12/10/2026
-nexia 3,2019,124000,petrol,automatic,8500,avtoelon,12/10/2026
-nexia 3,2020,99200,gas,manual,7400,avtoelon,12/10/2026
-nexia 3,2018,146000,petrol,automatic,8000,avtoelon,12/10/2026
-nexia 3,2022,71000,gas,automatic,9300,avtoelon,12/10/2026
-nexia 3,2018,330000,petrol,automatic,5800,avtoelon,12/10/2026
-nexia 3,2020,162000,gas,manual,7250,avtoelon,12/10/2026
-nexia 3,2019,138000,petrol,automatic,6950,avtoelon,12/10/2026
-nexia 3,2022,60000,petrol,manual,8500,avtoelon,12/10/2026
-nexia 3,2019,96000,petrol,manual,7024,avtoelon,12/10/2026
-nexia 3,2019,177000,gas,manual,6800,avtoelon,12/10/2026
-nexia 3,2021,99227,petrol,automatic,7600,avtoelon,12/10/2026
-nexia 3,2019,287320,gas,automatic,6800,avtoelon,12/10/2026
-nexia 3,2020,255000,gas,manual,5500,avtoelon,12/10/2026
-nexia 3,2020,130000,petrol,manual,7000,avtoelon,12/10/2026
-nexia 3,2019,65000,petrol,automatic,8200,avtoelon,12/10/2026
-nexia 3,2021,68000,petrol,automatic,7700,avtoelon,12/10/2026
-nexia 3,2020,217000,gas,automatic,6800,avtoelon,12/10/2026
-nexia 3,2020,166000,petrol,automatic,8050,avtoelon,12/10/2026
-nexia 3,2020,218000,petrol,automatic,8100,avtoelon,12/10/2026
-nexia 3,2020,75600,petrol,automatic,7000,avtoelon,12/10/2026
-nexia 3,2019,152000,petrol,manual,6200,avtoelon,12/10/2026
-nexia 3,2019,111659,petrol,manual,6600,avtoelon,12/10/2026
-nexia 3,2018,205092,petrol,automatic,7000,avtoelon,12/10/2026
-nexia 3,2018,280000,gas,manual,6200,avtoelon,12/10/2026
-nexia 3,2019,64500,petrol,automatic,8000,avtoelon,12/10/2026
-nexia 3,2019,173000,petrol,manual,6350,avtoelon,12/10/2026
-nexia 3,2020,30000,petrol,automatic,8200,avtoelon,12/10/2026
-nexia 3,2022,32000,petrol,automatic,8600,avtoelon,12/10/2026
-nexia 3,2017,150000,petrol,automatic,6900,avtoelon,12/10/2026
-lacetti,2012,3200,gas,manual,4200,avtoelon,12/10/2026
-lacetti,2019,35900,gas,manual,10800,avtoelon,12/10/2026
-lacetti,2023,39000,petrol,manual,10500,avtoelon,12/10/2026
-lacetti,2013,200000,petrol,manual,5600,avtoelon,12/10/2026
-lacetti,2013,228000,petrol,automatic,5800,avtoelon,12/10/2026
-lacetti,2010,400000,gas,manual,3719,avtoelon,12/10/2026
-lacetti,2012,290000,gas,manual,5600,avtoelon,12/10/2026
-lacetti,2011,405000,gas,manual,4300,avtoelon,12/10/2026
-lacetti,2010,250000,petrol,automatic,5000,avtoelon,12/10/2026
-lacetti,2023,65000,petrol,automatic,12250,avtoelon,12/10/2026
-lacetti,2005,295800,gas,manual,4500,avtoelon,12/10/2026
-lacetti,2010,187028,petrol,manual,5000,avtoelon,12/10/2026
-lacetti,2013,197000,gas,automatic,6700,avtoelon,12/10/2026
-lacetti,2012,220000,petrol,manual,6198,avtoelon,12/10/2026
-lacetti,2010,275000,gas,manual,6500,avtoelon,12/10/2026
-lacetti,2013,172000,petrol,automatic,6033,avtoelon,12/10/2026
-lacetti,2013,234000,petrol,manual,7000,avtoelon,12/10/2026
-lacetti,2010,500000,petrol,manual,4500,avtoelon,12/10/2026
-lacetti,2012,120000,gas,manual,5000,avtoelon,12/10/2026
-lacetti,2011,250000,petrol,automatic,5500,avtoelon,12/10/2026
-lacetti,2013,195000,gas,automatic,6800,avtoelon,12/10/2026
-lacetti,2011,243000,petrol,automatic,5100,avtoelon,12/10/2026
-lacetti,2008,340000,petrol,manual,6000,avtoelon,12/10/2026
-lacetti,2010,268000,gas,manual,4290,avtoelon,12/10/2026
-lacetti,2010,434479,petrol,manual,3800,avtoelon,12/10/2026
-lacetti,2010,230000,petrol,automatic,6000,avtoelon,12/10/2026
-lacetti,2012,160000,gas,manual,5200,avtoelon,12/10/2026
-lacetti,2009,225000,gas,automatic,5500,avtoelon,12/10/2026
-lacetti,2010,350000,petrol,automatic,4100,avtoelon,12/10/2026
-lacetti,2012,21000,petrol,manual,7500,avtoelon,12/10/2026
-lacetti,2011,205000,petrol,manual,4600,avtoelon,12/10/2026
-lacetti,2011,350000,gas,manual,3950,avtoelon,12/10/2026
-lacetti,2011,350000,gas,manual,5500,avtoelon,12/10/2026
-lacetti,2022,43000,petrol,manual,11000,avtoelon,12/10/2026
-lacetti,2005,335600,petrol,manual,3471,avtoelon,12/10/2026
-lacetti,2023,84000,gas,manual,9917,avtoelon,12/10/2026
-lacetti,2023,66500,gas,automatic,11000,avtoelon,12/10/2026
-lacetti,2013,197350,gas,automatic,6750,avtoelon,12/10/2026
-matiz,2010,150000,gas,manual,2000,avtoelon,12/10/2026
-matiz,2012,191000,petrol,manual,2650,avtoelon,12/10/2026
-matiz,2017,116000,petrol,manual,3100,avtoelon,12/10/2026
-matiz,2012,177000,gas,manual,2600,avtoelon,12/10/2026
-matiz,2013,250000,petrol,manual,3000,avtoelon,12/10/2026
-matiz,2009,350000,gas,manual,3000,avtoelon,12/10/2026
-matiz,2004,450000,petrol,manual,2500,avtoelon,12/10/2026
-matiz,2010,92000,petrol,manual,3500,avtoelon,12/10/2026
-matiz,2013,125500,petrol,manual,3000,avtoelon,12/10/2026
-matiz,2014,74000,petrol,manual,4444,avtoelon,12/10/2026
-matiz,2016,118000,petrol,manual,3300,avtoelon,12/10/2026
-matiz,2013,260000,gas,manual,2800,avtoelon,12/10/2026
-matiz,2009,400000,petrol,manual,3000,avtoelon,12/10/2026
-matiz,2014,250000,petrol,manual,2700,avtoelon,12/10/2026
-matiz,2009,179000,petrol,manual,2900,avtoelon,12/10/2026
-matiz,2006,350000,petrol,manual,2550,avtoelon,12/10/2026
-matiz,2016,64000,gas,manual,3471,avtoelon,12/10/2026
-matiz,2015,107000,gas,manual,3900,avtoelon,12/10/2026
-matiz,2017,145700,gas,manual,4500,avtoelon,12/10/2026
-matiz,2009,198000,gas,manual,2650,avtoelon,12/10/2026
-matiz,2009,175000,petrol,manual,2250,avtoelon,12/10/2026
-matiz,2012,52000,petrol,manual,4800,avtoelon,12/10/2026
-matiz,2010,200000,gas,manual,2200,avtoelon,12/10/2026
-matiz,2017,207000,gas,manual,3850,avtoelon,12/10/2026
-matiz,2017,334000,petrol,manual,3000,avtoelon,12/10/2026
-matiz,2011,470000,petrol,manual,2800,avtoelon,12/10/2026
-matiz,2015,93000,petrol,manual,4000,avtoelon,12/10/2026
-matiz,2009,35353,petrol,manual,2600,avtoelon,12/10/2026
-matiz,2012,317600,petrol,manual,3199,avtoelon,12/10/2026
-matiz,2013,154627,petrol,automatic,3500,avtoelon,12/10/2026
-matiz,2014,54000,petrol,manual,3200,avtoelon,12/10/2026
-matiz,2008,330000,petrol,manual,1800,avtoelon,12/10/2026
-matiz,2018,190000,petrol,manual,4500,avtoelon,12/10/2026
-matiz,2008,150000,petrol,manual,2500,avtoelon,12/10/2026
-matiz,2017,170000,petrol,manual,3500,avtoelon,12/10/2026
-matiz,2005,120000,petrol,manual,1818,avtoelon,12/10/2026
-onix,2025,32000,gas,manual,11400,avtoelon,12/10/2026
-onix,2023,96000,gas,automatic,12000,avtoelon,12/10/2026
-onix,2024,68000,gas,automatic,10900,avtoelon,12/10/2026
-onix,2023,47000,petrol,automatic,12500,avtoelon,12/10/2026
-onix,2023,28000,petrol,automatic,10150,avtoelon,12/10/2026
-onix,2025,32250,gas,automatic,12250,avtoelon,12/10/2026
-onix,2026,6000,petrol,automatic,14199,avtoelon,12/10/2026
-onix,2024,49000,gas,automatic,11500,avtoelon,12/10/2026
-onix,2025,627,petrol,automatic,7500,avtoelon,12/10/2026
-onix,2024,100000,gas,automatic,9000,avtoelon,12/10/2026
-onix,2025,30500,petrol,automatic,15000,avtoelon,12/10/2026
-onix,2023,59000,petrol,automatic,10900,avtoelon,12/10/2026
-onix,2025,27000,petrol,automatic,13150,avtoelon,12/10/2026
-onix,2024,92000,gas,automatic,10673,avtoelon,12/10/2026
-onix,2024,22150,petrol,automatic,12600,avtoelon,12/10/2026
-onix,2023,95000,gas,automatic,9400,avtoelon,12/10/2026
-onix,2023,60000,petrol,automatic,11000,avtoelon,12/10/2026
-onix,2025,15000,petrol,automatic,12500,avtoelon,12/10/2026
-onix,2023,72000,petrol,automatic,11000,avtoelon,12/10/2026
-onix,2023,102000,petrol,automatic,10600,avtoelon,12/10/2026
-onix,2024,33000,gas,automatic,12600,avtoelon,12/10/2026
-onix,2024,41000,gas,automatic,13200,avtoelon,12/10/2026
-onix,2026,15500,petrol,automatic,14300,avtoelon,12/10/2026
-onix,2023,60000,gas,automatic,10400,avtoelon,12/10/2026
-onix,2024,38300,gas,automatic,11800,avtoelon,12/10/2026
-onix,2025,23500,petrol,automatic,12500,avtoelon,12/10/2026
-onix,2024,41000,petrol,automatic,11700,avtoelon,12/10/2026
-onix,2023,32000,petrol,automatic,10000,avtoelon,12/10/2026
-onix,2024,15000,petrol,automatic,10300,avtoelon,12/10/2026
-onix,2024,28000,petrol,automatic,12700,avtoelon,12/10/2026
-onix,2024,19000,gas,automatic,11500,avtoelon,12/10/2026
-onix,2024,29000,petrol,automatic,12800,avtoelon,12/10/2026
-onix,2025,52000,gas,automatic,14000,avtoelon,12/10/2026
-onix,2024,37300,gas,automatic,12350,avtoelon,12/10/2026
-onix,2023,19000,petrol,manual,9850,avtoelon,12/10/2026
-onix,2024,48000,petrol,automatic,12700,avtoelon,12/10/2026
-onix,2025,22000,gas,automatic,11138,avtoelon,12/10/2026
-onix,2025,17000,gas,manual,10560,avtoelon,12/10/2026
-onix,2023,34500,petrol,automatic,10200,avtoelon,12/10/2026
-captiva,2018,51000,gas,automatic,17800,avtoelon,12/10/2026
-captiva,2012,197312,petrol,automatic,9000,avtoelon,12/10/2026
-captiva,2015,144600,gas,automatic,10100,avtoelon,12/10/2026
-captiva,2013,270000,petrol,automatic,8800,avtoelon,12/10/2026
-captiva,2009,310000,gas,automatic,5200,avtoelon,12/10/2026
-captiva,2012,101142,petrol,manual,8550,avtoelon,12/10/2026
-captiva,2015,188000,petrol,automatic,8500,avtoelon,12/10/2026
-captiva,2016,75000,petrol,automatic,12950,avtoelon,12/10/2026
-captiva,2013,209000,gas,automatic,9000,avtoelon,12/10/2026
-captiva,2017,136900,petrol,automatic,14300,avtoelon,12/10/2026
-captiva,2013,157000,petrol,automatic,9900,avtoelon,12/10/2026
-captiva,2012,96500,petrol,automatic,9900,avtoelon,12/10/2026
-captiva,2017,156000,petrol,automatic,16500,avtoelon,12/10/2026
-captiva,2014,170000,petrol,automatic,10200,avtoelon,12/10/2026
-captiva,2018,72000,petrol,automatic,15000,avtoelon,12/10/2026
-captiva,2008,190000,petrol,automatic,5000,avtoelon,12/10/2026
-captiva,2016,157000,petrol,automatic,13000,avtoelon,12/10/2026
-captiva,2010,350000,petrol,automatic,6611,avtoelon,12/10/2026
-captiva,2012,222285,petrol,automatic,7000,avtoelon,12/10/2026
-captiva,2018,176400,petrol,automatic,15040,avtoelon,12/10/2026
-captiva,2012,233000,gas,automatic,6200,avtoelon,12/10/2026
-captiva,2010,145000,gas,automatic,8000,avtoelon,12/10/2026
-captiva,2013,132000,gas,automatic,10700,avtoelon,12/10/2026
-captiva,2010,195000,gas,automatic,7300,avtoelon,12/10/2026
-captiva,2017,61099,petrol,automatic,14800,avtoelon,12/10/2026
-captiva,2024,43000,gas,automatic,18500,avtoelon,12/10/2026
-captiva,2013,111111,petrol,automatic,9000,avtoelon,12/10/2026
-captiva,2012,152000,petrol,automatic,10000,avtoelon,12/10/2026
-captiva,2017,198000,petrol,automatic,14500,avtoelon,12/10/2026
-captiva,2012,250000,petrol,automatic,8100,avtoelon,12/10/2026
-captiva,2012,178000,petrol,automatic,10743,avtoelon,12/10/2026
-captiva,2023,72800,petrol,automatic,20000,avtoelon,12/10/2026
-captiva,2013,199000,gas,automatic,9900,avtoelon,12/10/2026
-captiva,2015,85000,petrol,automatic,12500,avtoelon,12/10/2026
-captiva,2013,140000,petrol,automatic,9000,avtoelon,12/10/2026
-captiva,2018,164000,petrol,automatic,14000,avtoelon,12/10/2026
-captiva,2018,84684,petrol,automatic,15900,avtoelon,12/10/2026
-captiva,2016,140000,petrol,automatic,11600,avtoelon,12/10/2026
-captiva,2012,272000,petrol,manual,8500,avtoelon,12/10/2026
-tracker,2019,110000,petrol,manual,7750,avtoelon,12/10/2026
-tracker,2019,122000,petrol,manual,8999,avtoelon,12/10/2026
-tracker,2024,2435,gas,automatic,15150,avtoelon,12/10/2026
-tracker,2020,38000,petrol,manual,9300,avtoelon,12/10/2026
-tracker,2019,110000,petrol,automatic,9300,avtoelon,12/10/2026
-tracker,2019,84000,gas,automatic,10500,avtoelon,12/10/2026
-tracker,2019,141000,petrol,automatic,8500,avtoelon,12/10/2026
-tracker,2021,56000,petrol,automatic,14000,avtoelon,12/10/2026
-tracker,2020,124000,gas,automatic,9700,avtoelon,12/10/2026
-tracker,2019,150000,petrol,automatic,8500,avtoelon,12/10/2026
-tracker,2019,112000,petrol,manual,9000,avtoelon,12/10/2026
-tracker,2019,230000,gas,automatic,10000,avtoelon,12/10/2026
-tracker,2019,102000,petrol,automatic,9800,avtoelon,12/10/2026
-tracker,2019,160000,gas,automatic,10200,avtoelon,12/10/2026
-tracker,2019,250000,gas,automatic,10200,avtoelon,12/10/2026
-tracker,2019,93800,petrol,automatic,10500,avtoelon,12/10/2026
-tracker,2019,170000,petrol,automatic,9500,avtoelon,12/10/2026
-tracker,2023,89921,petrol,manual,15000,avtoelon,12/10/2026
-tracker,2020,107000,petrol,automatic,9555,avtoelon,12/10/2026
-tracker,2023,45000,petrol,automatic,13800,avtoelon,12/10/2026
-tracker,2023,57000,petrol,automatic,13900,avtoelon,12/10/2026
-tracker,2024,31000,petrol,automatic,14500,avtoelon,12/10/2026
-tracker,2019,93000,gas,automatic,8950,avtoelon,12/10/2026
-tracker,2019,85000,petrol,automatic,9300,avtoelon,12/10/2026
-tracker,2020,98000,gas,automatic,10700,avtoelon,12/10/2026
-tracker,2023,73000,gas,automatic,12499,avtoelon,12/10/2026
-tracker,2021,78900,petrol,automatic,14462,avtoelon,12/10/2026
-tracker,2019,60000,petrol,automatic,10200,avtoelon,12/10/2026
-tracker,2024,60000,petrol,automatic,14500,avtoelon,12/10/2026
-tracker,2019,78000,petrol,manual,10700,avtoelon,12/10/2026
-tracker,2019,47000,petrol,automatic,9950,avtoelon,12/10/2026
-tracker,2019,124000,petrol,automatic,10500,avtoelon,12/10/2026
-tracker,2018,90000,gas,automatic,10300,avtoelon,12/10/2026
-tracker,2019,109000,petrol,manual,9000,avtoelon,12/10/2026
-tracker,2023,38500,petrol,automatic,14500,avtoelon,12/10/2026
-tracker,2019,131852,gas,automatic,11000,avtoelon,12/10/2026
-tracker,2019,310000,gas,manual,8264,avtoelon,12/10/2026
-tracker,2023,42000,petrol,automatic,13000,avtoelon,12/10/2026
-tracker,2023,32000,petrol,automatic,13200,avtoelon,12/10/2026
-epica,2010,281000,petrol,automatic,6700,avtoelon,12/10/2026
-epica,2009,199300,gas,automatic,6500,avtoelon,12/10/2026
-epica,2011,380000,petrol,automatic,6500,avtoelon,12/10/2026
-epica,2010,170000,petrol,automatic,5300,avtoelon,12/10/2026
-epica,2009,410000,petrol,manual,5950,avtoelon,12/10/2026
-epica,2010,117000,petrol,automatic,10000,avtoelon,12/10/2026
-epica,2010,200000,petrol,automatic,5900,avtoelon,12/10/2026
-epica,2011,210000,petrol,manual,5500,avtoelon,12/10/2026
-epica,2010,310000,petrol,manual,4000,avtoelon,12/10/2026
-epica,2011,165000,petrol,automatic,7437,avtoelon,12/10/2026
-epica,2010,120000,gas,automatic,6500,avtoelon,12/10/2026
-epica,2008,227000,gas,automatic,4800,avtoelon,12/10/2026
-epica,2011,300000,petrol,manual,6000,avtoelon,12/10/2026
-epica,2010,90000,petrol,automatic,6000,avtoelon,12/10/2026
-epica,2011,200000,petrol,automatic,6800,avtoelon,12/10/2026
-epica,2011,210880,petrol,automatic,6550,avtoelon,12/10/2026
-epica,2008,410000,petrol,automatic,4900,avtoelon,12/10/2026
-epica,2008,253000,petrol,manual,5650,avtoelon,12/10/2026
-epica,2008,274000,petrol,manual,4500,avtoelon,12/10/2026
-epica,2011,221000,gas,manual,5600,avtoelon,12/10/2026
-epica,2010,217000,petrol,automatic,7500,avtoelon,12/10/2026
-epica,2011,400000,gas,automatic,6300,avtoelon,12/10/2026
-epica,2010,270000,petrol,automatic,5700,avtoelon,12/10/2026
-epica,2010,198000,petrol,automatic,6300,avtoelon,12/10/2026
-epica,2010,227000,gas,automatic,7886,avtoelon,12/10/2026
-epica,2011,204000,petrol,automatic,7000,avtoelon,12/10/2026
-epica,2011,375000,petrol,automatic,4650,avtoelon,12/10/2026
-epica,2008,200000,petrol,automatic,7000,avtoelon,12/10/2026
-epica,2011,205000,petrol,manual,4950,avtoelon,12/10/2026
-epica,2011,361441,petrol,manual,6800,avtoelon,12/10/2026
-epica,2011,176000,gas,manual,5500,avtoelon,12/10/2026
-epica,2008,337000,petrol,manual,4500,avtoelon,12/10/2026
-epica,2008,350000,gas,automatic,5400,avtoelon,12/10/2026
-epica,2010,300000,petrol,automatic,6033,avtoelon,12/10/2026
-epica,2010,288000,petrol,manual,5000,avtoelon,12/10/2026
-epica,2007,390000,petrol,automatic,6500,avtoelon,12/10/2026
+brand_model,year,mileage_km,fuel,transmission,price_usd,age,brand
+Cobalt,2023,28500,petrol,automatic,9950,3,Cobalt
+Lacetti,2012,320000,gas,manual,4200,14,Lacetti
+Captiva,2012,107000,gas,automatic,9800,14,Captiva
+Onix,2024,13000,petrol,automatic,13000,2,Onix
+Epica,2010,190000,gas,automatic,7920,16,Epica
+Spark,2014,473000,gas,manual,4500,12,Spark
+Lacetti,2023,145000,petrol,manual,9500,3,Lacetti
+Spark,2022,29000,petrol,automatic,8100,4,Spark
+Labo,2022,102000,gas,manual,5700,4,Labo
+Damas,2024,90000,gas,manual,5000,2,Damas
+Spark,2013,268000,gas,manual,4900,13,Spark
+Tracker,2025,30000,petrol,automatic,16500,1,Tracker
+Cobalt,2025,28000,petrol,automatic,12000,1,Cobalt
+Cobalt,2018,165000,gas,manual,8500,8,Cobalt
+Cobalt,2020,141411,petrol,manual,9503,6,Cobalt
+Cobalt,2022,76000,petrol,automatic,9500,4,Cobalt
+Cobalt,2024,60000,gas,automatic,11000,2,Cobalt
+Cobalt,2026,36000,petrol,automatic,12200,0,Cobalt
+Cobalt,2021,44000,petrol,automatic,10000,5,Cobalt
+Cobalt,2023,136000,petrol,automatic,9000,3,Cobalt
+Cobalt,2019,83000,petrol,manual,9000,7,Cobalt
+Cobalt,2020,93000,petrol,automatic,8600,6,Cobalt
+Cobalt,2013,244000,petrol,manual,5371,13,Cobalt
+Cobalt,2020,113000,petrol,manual,8027,6,Cobalt
+Cobalt,2024,32000,petrol,automatic,10344,2,Cobalt
+Cobalt,2013,8500,petrol,manual,11500,13,Cobalt
+Cobalt,2015,182000,petrol,manual,7487,11,Cobalt
+Cobalt,2021,74000,gas,automatic,8500,5,Cobalt
+Cobalt,2020,36000,gas,automatic,9800,6,Cobalt
+Cobalt,2019,57000,gas,automatic,8300,7,Cobalt
+Cobalt,2020,91500,gas,automatic,8300,6,Cobalt
+Cobalt,2024,42000,gas,automatic,9500,2,Cobalt
+Cobalt,2026,6000,gas,automatic,11500,0,Cobalt
+Cobalt,2014,324000,gas,manual,5900,12,Cobalt
+Cobalt,2023,10000,petrol,automatic,10830,3,Cobalt
+Cobalt,2022,92679,petrol,automatic,9517,4,Cobalt
+Cobalt,2024,157000,petrol,automatic,10000,2,Cobalt
+Cobalt,2026,1500,petrol,automatic,12868,0,Cobalt
+Cobalt,2024,12500,petrol,automatic,10600,2,Cobalt
+Cobalt,2024,63000,petrol,automatic,9500,2,Cobalt
+Cobalt,2024,20000,petrol,automatic,10510,2,Cobalt
+Cobalt,2022,46000,petrol,automatic,11000,4,Cobalt
+Cobalt,2024,43000,petrol,automatic,9930,2,Cobalt
+Cobalt,2024,68000,petrol,automatic,10500,2,Cobalt
+Cobalt,2021,86000,petrol,automatic,9600,5,Cobalt
+Cobalt,2025,36000,petrol,automatic,11487,1,Cobalt
+Cobalt,2023,55000,petrol,automatic,9800,3,Cobalt
+Cobalt,2021,50000,petrol,manual,10000,5,Cobalt
+Cobalt,2020,90000,petrol,manual,8677,6,Cobalt
+Cobalt,2020,76000,petrol,manual,9255,6,Cobalt
+Cobalt,2021,76000,petrol,manual,9586,5,Cobalt
+Cobalt,2023,83000,gas,manual,9503,3,Cobalt
+Cobalt,2025,4000,petrol,automatic,11500,1,Cobalt
+Cobalt,2020,220000,gas,automatic,7024,6,Cobalt
+Spark,2021,67000,petrol,automatic,8000,5,Spark
+Spark,2022,75000,gas,automatic,8200,4,Spark
+Spark,2020,116000,petrol,automatic,6600,6,Spark
+Spark,2015,70000,petrol,automatic,5800,11,Spark
+Spark,2016,366000,petrol,manual,5700,10,Spark
+Spark,2013,400000,petrol,manual,4300,13,Spark
+Spark,2022,33000,petrol,automatic,8850,4,Spark
+Spark,2019,180000,gas,automatic,7800,7,Spark
+Spark,2020,58000,petrol,automatic,8200,6,Spark
+Spark,2018,205000,petrol,automatic,7000,8,Spark
+Spark,2015,173300,petrol,automatic,5500,11,Spark
+Spark,2016,99000,gas,manual,5800,10,Spark
+Spark,2020,132000,petrol,manual,5999,6,Spark
+Spark,2015,150000,petrol,manual,5800,11,Spark
+Spark,2020,61000,gas,automatic,6500,6,Spark
+Spark,2019,127000,gas,manual,5800,7,Spark
+Spark,2020,108000,gas,manual,6200,6,Spark
+Spark,2019,109000,gas,automatic,7600,7,Spark
+Spark,2020,51276,gas,manual,6950,6,Spark
+Spark,2015,148000,gas,manual,5500,11,Spark
+Labo,2025,47,gas,manual,11404,1,Labo
+Labo,2022,115000,gas,manual,7200,4,Labo
+Labo,2008,370000,gas,manual,4500,18,Labo
+Labo,2016,200000,gas,manual,3900,10,Labo
+Labo,2026,15000,gas,manual,8000,0,Labo
+Labo,2024,37000,gas,manual,7024,2,Labo
+Labo,2026,5000,gas,manual,7800,0,Labo
+Labo,2025,4000,gas,manual,7900,1,Labo
+Labo,2023,72000,gas,manual,7603,3,Labo
+Labo,2025,1500,gas,manual,7000,1,Labo
+Labo,2012,400000,gas,manual,3900,14,Labo
+Labo,2022,57000,gas,manual,5800,4,Labo
+Labo,2018,290000,gas,manual,5500,8,Labo
+Labo,2025,16000,gas,manual,8264,1,Labo
+Labo,2025,39000,gas,manual,8264,1,Labo
+Labo,2023,42000,gas,manual,6800,3,Labo
+Labo,2022,247000,gas,manual,5800,4,Labo
+Labo,2025,14500,petrol,manual,8000,1,Labo
+Labo,2025,15600,gas,manual,7500,1,Labo
+Labo,2025,22000,gas,manual,7800,1,Labo
+Labo,2024,87000,gas,manual,6300,2,Labo
+Labo,2024,34000,gas,manual,7000,2,Labo
+Labo,2024,107000,gas,manual,9090,2,Labo
+Labo,2026,7500,gas,manual,8200,0,Labo
+Labo,1998,580000,gas,manual,2600,28,Labo
+Labo,2024,59000,gas,manual,7600,2,Labo
+Labo,2023,73000,gas,manual,6000,3,Labo
+Labo,2025,58500,gas,manual,6700,1,Labo
+Labo,2016,600000,gas,manual,3000,10,Labo
+Labo,2026,6300,gas,manual,8000,0,Labo
+Labo,2025,31000,gas,manual,7900,1,Labo
+Labo,2006,274000,gas,manual,3000,20,Labo
+Labo,2025,25000,gas,manual,7000,1,Labo
+Labo,2024,51000,gas,manual,7700,2,Labo
+Spark,2013,270000,petrol,manual,4800,13,Spark
+Spark,2020,116000,petrol,automatic,7500,6,Spark
+Spark,2022,33000,petrol,automatic,9000,4,Spark
+Spark,2023,140000,petrol,manual,7000,3,Spark
+Spark,2019,166000,petrol,manual,5785,7,Spark
+Spark,2017,215000,gas,automatic,6700,9,Spark
+Spark,2014,351700,petrol,manual,3719,12,Spark
+Spark,2019,114000,petrol,manual,5500,7,Spark
+Spark,2017,93000,petrol,automatic,6500,9,Spark
+Spark,2022,48000,petrol,automatic,8800,4,Spark
+Spark,2019,180000,petrol,manual,6500,7,Spark
+Spark,2020,82600,petrol,automatic,7500,6,Spark
+Spark,2018,42000,petrol,manual,6450,8,Spark
+Spark,2014,442000,petrol,manual,4600,12,Spark
+Spark,2021,91000,gas,automatic,7400,5,Spark
+Spark,2022,45000,petrol,automatic,7851,4,Spark
+Spark,2022,63000,petrol,automatic,8100,4,Spark
+Spark,2019,240000,gas,manual,6000,7,Spark
+Spark,2011,400000,petrol,manual,4600,15,Spark
+Spark,2020,104000,petrol,manual,6000,6,Spark
+Gentra,2023,145000,petrol,manual,9500,3,Gentra
+Gentra,2016,197150,gas,automatic,6800,10,Gentra
+Gentra,2019,212000,gas,automatic,9500,7,Gentra
+Gentra,2022,130000,petrol,manual,8150,4,Gentra
+Gentra,2020,63000,petrol,automatic,10600,6,Gentra
+Gentra,2022,67000,petrol,automatic,11000,4,Gentra
+Gentra,2021,113500,petrol,automatic,9500,5,Gentra
+Gentra,2020,125000,gas,automatic,8700,6,Gentra
+Gentra,2019,207000,petrol,automatic,8000,7,Gentra
+Gentra,2023,69000,petrol,automatic,12500,3,Gentra
+Gentra,2023,26000,petrol,manual,10500,3,Gentra
+Gentra,2023,61000,petrol,manual,9600,3,Gentra
+Gentra,2022,106000,petrol,manual,10500,4,Gentra
+Gentra,2021,66129,petrol,manual,9090,5,Gentra
+Gentra,2023,61000,petrol,automatic,10800,3,Gentra
+Gentra,2020,131000,petrol,automatic,10200,6,Gentra
+Gentra,2015,173000,petrol,automatic,6000,11,Gentra
+Gentra,2014,299000,petrol,automatic,6600,12,Gentra
+Gentra,2022,55000,petrol,manual,9500,4,Gentra
+Gentra,2019,105000,gas,manual,7437,7,Gentra
+Gentra,2019,82000,petrol,automatic,9000,7,Gentra
+Gentra,2023,41000,gas,automatic,13139,3,Gentra
+Gentra,2020,120000,petrol,automatic,8500,6,Gentra
+Gentra,2019,114800,petrol,automatic,7500,7,Gentra
+Gentra,2023,116000,gas,automatic,10500,3,Gentra
+Gentra,2023,80000,petrol,automatic,10900,3,Gentra
+Gentra,2020,160000,petrol,automatic,9800,6,Gentra
+Gentra,2023,52000,petrol,automatic,13000,3,Gentra
+Gentra,2022,4100,petrol,manual,10800,4,Gentra
+Gentra,2018,103000,petrol,automatic,8700,8,Gentra
+Gentra,2021,120000,petrol,automatic,9300,5,Gentra
+Gentra,2022,77000,petrol,automatic,10350,4,Gentra
+Gentra,2022,110000,gas,manual,8600,4,Gentra
+Gentra,2022,25700,petrol,manual,11000,4,Gentra
+Gentra,2021,163000,petrol,automatic,11000,5,Gentra
+Gentra,2019,235000,gas,manual,8500,7,Gentra
+Gentra,2023,29000,petrol,automatic,12809,3,Gentra
+Gentra,2023,47000,petrol,automatic,12500,3,Gentra
+Gentra,2015,300000,petrol,manual,4700,11,Gentra
+Gentra,2023,100000,gas,manual,10743,3,Gentra
+Damas,2025,28000,gas,manual,6300,1,Damas
+Damas,2021,213000,gas,manual,4500,5,Damas
+Damas,2026,50000,gas,manual,7100,0,Damas
+Damas,2025,9600,petrol,manual,6600,1,Damas
+Damas,2016,288000,gas,manual,2000,10,Damas
+Damas,2025,26850,petrol,manual,5750,1,Damas
+Damas,2025,786,petrol,manual,7000,1,Damas
+Damas,2024,53000,gas,manual,5800,2,Damas
+Damas,2026,14000,gas,manual,7000,0,Damas
+Damas,2013,300000,gas,manual,2892,13,Damas
+Damas,2025,3700,gas,manual,6800,1,Damas
+Damas,2016,177000,gas,manual,3750,10,Damas
+Damas,2025,32000,gas,manual,6300,1,Damas
+Damas,2016,196000,gas,manual,3300,10,Damas
+Damas,2025,42000,gas,manual,5500,1,Damas
+Damas,2026,4000,gas,manual,7200,0,Damas
+Damas,2025,34000,gas,manual,6050,1,Damas
+Damas,2024,146000,gas,manual,5200,2,Damas
+Damas,2019,108000,gas,manual,4800,7,Damas
+Damas,2023,100000,gas,manual,5400,3,Damas
+Damas,2021,108000,gas,manual,4958,5,Damas
+Damas,2024,85000,gas,manual,5800,2,Damas
+Damas,2023,48000,gas,manual,5600,3,Damas
+Damas,2000,678000,gas,manual,1400,26,Damas
+Damas,2022,38000,petrol,manual,5000,4,Damas
+Damas,2025,25000,gas,manual,5500,1,Damas
+Damas,2023,125000,gas,manual,4297,3,Damas
+Damas,2025,3000,petrol,manual,7600,1,Damas
+Damas,2022,95700,gas,manual,5000,4,Damas
+Damas,2024,41000,gas,manual,5371,2,Damas
+Damas,2025,32000,gas,manual,6500,1,Damas
+Damas,2018,193000,gas,manual,3600,8,Damas
+Damas,2025,41000,gas,manual,6500,1,Damas
+Damas,2024,22000,gas,manual,5100,2,Damas
+Damas,1998,111111,gas,manual,1322,28,Damas
+Damas,2003,406000,gas,manual,1818,23,Damas
+Damas,2023,36000,gas,manual,6000,3,Damas
+Damas,2020,107000,gas,manual,4350,6,Damas
+Nexia 3,2018,120000,petrol,manual,6776,8,Nexia
+Nexia 3,2019,99500,petrol,manual,6611,7,Nexia
+Nexia 3,2022,49000,petrol,manual,7400,4,Nexia
+Nexia 3,2020,204000,petrol,automatic,7500,6,Nexia
+Nexia 3,2017,93600,petrol,automatic,6700,9,Nexia
+Nexia 3,2017,133000,gas,automatic,6500,9,Nexia
+Nexia 3,2017,250000,petrol,automatic,6200,9,Nexia
+Nexia 3,2022,74000,gas,automatic,8500,4,Nexia
+Nexia 3,2022,81000,gas,automatic,8500,4,Nexia
+Nexia 3,2019,100300,petrol,manual,6611,7,Nexia
+Nexia 3,2019,286000,petrol,manual,6000,7,Nexia
+Nexia 3,2019,124000,petrol,automatic,8500,7,Nexia
+Nexia 3,2020,99200,gas,manual,7400,6,Nexia
+Nexia 3,2018,146000,petrol,automatic,8000,8,Nexia
+Nexia 3,2022,71000,gas,automatic,9300,4,Nexia
+Nexia 3,2018,330000,petrol,automatic,5800,8,Nexia
+Nexia 3,2020,162000,gas,manual,7250,6,Nexia
+Nexia 3,2019,138000,petrol,automatic,6950,7,Nexia
+Nexia 3,2022,60000,petrol,manual,8500,4,Nexia
+Nexia 3,2019,96000,petrol,manual,7024,7,Nexia
+Nexia 3,2019,177000,gas,manual,6800,7,Nexia
+Nexia 3,2021,99227,petrol,automatic,7600,5,Nexia
+Nexia 3,2019,287320,gas,automatic,6800,7,Nexia
+Nexia 3,2020,255000,gas,manual,5500,6,Nexia
+Nexia 3,2020,130000,petrol,manual,7000,6,Nexia
+Nexia 3,2019,65000,petrol,automatic,8200,7,Nexia
+Nexia 3,2021,68000,petrol,automatic,7700,5,Nexia
+Nexia 3,2020,217000,gas,automatic,6800,6,Nexia
+Nexia 3,2020,166000,petrol,automatic,8050,6,Nexia
+Nexia 3,2020,218000,petrol,automatic,8100,6,Nexia
+Nexia 3,2020,75600,petrol,automatic,7000,6,Nexia
+Nexia 3,2019,152000,petrol,manual,6200,7,Nexia
+Nexia 3,2019,111659,petrol,manual,6600,7,Nexia
+Nexia 3,2018,205092,petrol,automatic,7000,8,Nexia
+Nexia 3,2018,280000,gas,manual,6200,8,Nexia
+Nexia 3,2019,64500,petrol,automatic,8000,7,Nexia
+Nexia 3,2019,173000,petrol,manual,6350,7,Nexia
+Nexia 3,2020,30000,petrol,automatic,8200,6,Nexia
+Nexia 3,2022,32000,petrol,automatic,8600,4,Nexia
+Nexia 3,2017,150000,petrol,automatic,6900,9,Nexia
+Lacetti,2012,3200,gas,manual,4200,14,Lacetti
+Lacetti,2019,35900,gas,manual,10800,7,Lacetti
+Lacetti,2023,39000,petrol,manual,10500,3,Lacetti
+Lacetti,2013,200000,petrol,manual,5600,13,Lacetti
+Lacetti,2013,228000,petrol,automatic,5800,13,Lacetti
+Lacetti,2010,400000,gas,manual,3719,16,Lacetti
+Lacetti,2012,290000,gas,manual,5600,14,Lacetti
+Lacetti,2011,405000,gas,manual,4300,15,Lacetti
+Lacetti,2010,250000,petrol,automatic,5000,16,Lacetti
+Lacetti,2023,65000,petrol,automatic,12250,3,Lacetti
+Lacetti,2005,295800,gas,manual,4500,21,Lacetti
+Lacetti,2010,187028,petrol,manual,5000,16,Lacetti
+Lacetti,2013,197000,gas,automatic,6700,13,Lacetti
+Lacetti,2012,220000,petrol,manual,6198,14,Lacetti
+Lacetti,2010,275000,gas,manual,6500,16,Lacetti
+Lacetti,2013,172000,petrol,automatic,6033,13,Lacetti
+Lacetti,2013,234000,petrol,manual,7000,13,Lacetti
+Lacetti,2010,500000,petrol,manual,4500,16,Lacetti
+Lacetti,2012,120000,gas,manual,5000,14,Lacetti
+Lacetti,2011,250000,petrol,automatic,5500,15,Lacetti
+Lacetti,2013,195000,gas,automatic,6800,13,Lacetti
+Lacetti,2011,243000,petrol,automatic,5100,15,Lacetti
+Lacetti,2008,340000,petrol,manual,6000,18,Lacetti
+Lacetti,2010,268000,gas,manual,4290,16,Lacetti
+Lacetti,2010,434479,petrol,manual,3800,16,Lacetti
+Lacetti,2010,230000,petrol,automatic,6000,16,Lacetti
+Lacetti,2012,160000,gas,manual,5200,14,Lacetti
+Lacetti,2009,225000,gas,automatic,5500,17,Lacetti
+Lacetti,2010,350000,petrol,automatic,4100,16,Lacetti
+Lacetti,2012,21000,petrol,manual,7500,14,Lacetti
+Lacetti,2011,205000,petrol,manual,4600,15,Lacetti
+Lacetti,2011,350000,gas,manual,3950,15,Lacetti
+Lacetti,2011,350000,gas,manual,5500,15,Lacetti
+Lacetti,2022,43000,petrol,manual,11000,4,Lacetti
+Lacetti,2005,335600,petrol,manual,3471,21,Lacetti
+Lacetti,2023,84000,gas,manual,9917,3,Lacetti
+Lacetti,2023,66500,gas,automatic,11000,3,Lacetti
+Lacetti,2013,197350,gas,automatic,6750,13,Lacetti
+Matiz,2010,150000,gas,manual,2000,16,Matiz
+Matiz,2006,526050,petrol,manual,2000,20,Matiz
+Matiz,2012,191000,petrol,manual,2650,14,Matiz
+Matiz,2017,116000,petrol,manual,3100,9,Matiz
+Matiz,2012,177000,gas,manual,2600,14,Matiz
+Matiz,2013,250000,petrol,manual,3000,13,Matiz
+Matiz,2009,350000,gas,manual,3000,17,Matiz
+Matiz,2004,450000,petrol,manual,2500,22,Matiz
+Matiz,2010,92000,petrol,manual,3500,16,Matiz
+Matiz,2013,125500,petrol,manual,3000,13,Matiz
+Matiz,2014,74000,petrol,manual,4444,12,Matiz
+Matiz,2016,118000,petrol,manual,3300,10,Matiz
+Matiz,2013,260000,gas,manual,2800,13,Matiz
+Matiz,2009,400000,petrol,manual,3000,17,Matiz
+Matiz,2014,250000,petrol,manual,2700,12,Matiz
+Matiz,2009,179000,petrol,manual,2900,17,Matiz
+Matiz,2006,350000,petrol,manual,2550,20,Matiz
+Matiz,2016,64000,gas,manual,3471,10,Matiz
+Matiz,2015,107000,gas,manual,3900,11,Matiz
+Matiz,2017,145700,gas,manual,4500,9,Matiz
+Matiz,2009,198000,gas,manual,2650,17,Matiz
+Matiz,2009,175000,petrol,manual,2250,17,Matiz
+Matiz,2011,629000,petrol,manual,3500,15,Matiz
+Matiz,2012,52000,petrol,manual,4800,14,Matiz
+Matiz,2010,200000,gas,manual,2200,16,Matiz
+Matiz,2017,207000,gas,manual,3850,9,Matiz
+Matiz,2017,334000,petrol,manual,3000,9,Matiz
+Matiz,2011,470000,petrol,manual,2800,15,Matiz
+Matiz,2015,93000,petrol,manual,4000,11,Matiz
+Matiz,2009,35353,petrol,manual,2600,17,Matiz
+Matiz,2012,317600,petrol,manual,3199,14,Matiz
+Matiz,2013,154627,petrol,automatic,3500,13,Matiz
+Matiz,2014,54000,petrol,manual,3200,12,Matiz
+Matiz,2010,578000,gas,manual,2300,16,Matiz
+Matiz,2008,330000,petrol,manual,1800,18,Matiz
+Matiz,2018,190000,petrol,manual,4500,8,Matiz
+Matiz,2008,150000,petrol,manual,2500,18,Matiz
+Matiz,2010,660000,gas,manual,2200,16,Matiz
+Matiz,2017,170000,petrol,manual,3500,9,Matiz
+Matiz,2005,120000,petrol,manual,1818,21,Matiz
+Onix,2025,32000,gas,manual,11400,1,Onix
+Onix,2023,96000,gas,automatic,12000,3,Onix
+Onix,2024,68000,gas,automatic,10900,2,Onix
+Onix,2023,47000,petrol,automatic,12500,3,Onix
+Onix,2023,28000,petrol,automatic,10150,3,Onix
+Onix,2025,32250,gas,automatic,12250,1,Onix
+Onix,2026,6000,petrol,automatic,14199,0,Onix
+Onix,2024,49000,gas,automatic,11500,2,Onix
+Onix,2025,627,petrol,automatic,7500,1,Onix
+Onix,2024,100000,gas,automatic,9000,2,Onix
+Onix,2025,30500,petrol,automatic,15000,1,Onix
+Onix,2023,59000,petrol,automatic,10900,3,Onix
+Onix,2025,27000,petrol,automatic,13150,1,Onix
+Onix,2024,92000,gas,automatic,10673,2,Onix
+Onix,2024,22150,petrol,automatic,12600,2,Onix
+Onix,2023,95000,gas,automatic,9400,3,Onix
+Onix,2023,60000,petrol,automatic,11000,3,Onix
+Onix,2025,15000,petrol,automatic,12500,1,Onix
+Onix,2023,72000,petrol,automatic,11000,3,Onix
+Onix,2023,102000,petrol,automatic,10600,3,Onix
+Onix,2024,33000,gas,automatic,12600,2,Onix
+Onix,2024,41000,gas,automatic,13200,2,Onix
+Onix,2026,15500,petrol,automatic,14300,0,Onix
+Onix,2023,60000,gas,automatic,10400,3,Onix
+Onix,2024,38300,gas,automatic,11800,2,Onix
+Onix,2025,23500,petrol,automatic,12500,1,Onix
+Onix,2024,41000,petrol,automatic,11700,2,Onix
+Onix,2023,32000,petrol,automatic,10000,3,Onix
+Onix,2024,15000,petrol,automatic,10300,2,Onix
+Onix,2024,28000,petrol,automatic,12700,2,Onix
+Onix,2024,19000,gas,automatic,11500,2,Onix
+Onix,2024,29000,petrol,automatic,12800,2,Onix
+Onix,2025,52000,gas,automatic,14000,1,Onix
+Onix,2024,37300,gas,automatic,12350,2,Onix
+Onix,2023,19000,petrol,manual,9850,3,Onix
+Onix,2024,48000,petrol,automatic,12700,2,Onix
+Onix,2025,22000,gas,automatic,11138,1,Onix
+Onix,2025,17000,gas,manual,10560,1,Onix
+Onix,2023,34500,petrol,automatic,10200,3,Onix
+Captiva,2018,51000,gas,automatic,17800,8,Captiva
+Captiva,2012,197312,petrol,automatic,9000,14,Captiva
+Captiva,2015,144600,gas,automatic,10100,11,Captiva
+Captiva,2013,270000,petrol,automatic,8800,13,Captiva
+Captiva,2009,310000,gas,automatic,5200,17,Captiva
+Captiva,2012,101142,petrol,manual,8550,14,Captiva
+Captiva,2015,188000,petrol,automatic,8500,11,Captiva
+Captiva,2016,75000,petrol,automatic,12950,10,Captiva
+Captiva,2013,209000,gas,automatic,9000,13,Captiva
+Captiva,2017,136900,petrol,automatic,14300,9,Captiva
+Captiva,2013,157000,petrol,automatic,9900,13,Captiva
+Captiva,2012,96500,petrol,automatic,9900,14,Captiva
+Captiva,2017,156000,petrol,automatic,16500,9,Captiva
+Captiva,2014,170000,petrol,automatic,10200,12,Captiva
+Captiva,2018,72000,petrol,automatic,15000,8,Captiva
+Captiva,2008,190000,petrol,automatic,5000,18,Captiva
+Captiva,2016,157000,petrol,automatic,13000,10,Captiva
+Captiva,2010,350000,petrol,automatic,6611,16,Captiva
+Captiva,2012,222285,petrol,automatic,7000,14,Captiva
+Captiva,2018,176400,petrol,automatic,15040,8,Captiva
+Captiva,2012,233000,gas,automatic,6200,14,Captiva
+Captiva,2010,145000,gas,automatic,8000,16,Captiva
+Captiva,2013,132000,gas,automatic,10700,13,Captiva
+Captiva,2010,195000,gas,automatic,7300,16,Captiva
+Captiva,2017,61099,petrol,automatic,14800,9,Captiva
+Captiva,2024,43000,gas,automatic,18500,2,Captiva
+Captiva,2013,111111,petrol,automatic,9000,13,Captiva
+Captiva,2012,152000,petrol,automatic,10000,14,Captiva
+Captiva,2017,198000,petrol,automatic,14500,9,Captiva
+Captiva,2012,250000,petrol,automatic,8100,14,Captiva
+Captiva,2012,178000,petrol,automatic,10743,14,Captiva
+Captiva,2023,72800,petrol,automatic,20000,3,Captiva
+Captiva,2013,199000,gas,automatic,9900,13,Captiva
+Captiva,2015,85000,petrol,automatic,12500,11,Captiva
+Captiva,2013,140000,petrol,automatic,9000,13,Captiva
+Captiva,2018,164000,petrol,automatic,14000,8,Captiva
+Captiva,2018,84684,petrol,automatic,15900,8,Captiva
+Captiva,2016,140000,petrol,automatic,11600,10,Captiva
+Captiva,2012,272000,petrol,manual,8500,14,Captiva
+Tracker,2019,110000,petrol,manual,7750,7,Tracker
+Tracker,2019,122000,petrol,manual,8999,7,Tracker
+Tracker,2024,2435,gas,automatic,15150,2,Tracker
+Tracker,2020,38000,petrol,manual,9300,6,Tracker
+Tracker,2019,110000,petrol,automatic,9300,7,Tracker
+Tracker,2019,84000,gas,automatic,10500,7,Tracker
+Tracker,2019,141000,petrol,automatic,8500,7,Tracker
+Tracker,2021,56000,petrol,automatic,14000,5,Tracker
+Tracker,2020,124000,gas,automatic,9700,6,Tracker
+Tracker,2019,150000,petrol,automatic,8500,7,Tracker
+Tracker,2019,112000,petrol,manual,9000,7,Tracker
+Tracker,2019,230000,gas,automatic,10000,7,Tracker
+Tracker,2019,102000,petrol,automatic,9800,7,Tracker
+Tracker,2019,160000,gas,automatic,10200,7,Tracker
+Tracker,2019,250000,gas,automatic,10200,7,Tracker
+Tracker,2019,93800,petrol,automatic,10500,7,Tracker
+Tracker,2019,170000,petrol,automatic,9500,7,Tracker
+Tracker,2023,89921,petrol,manual,15000,3,Tracker
+Tracker,2020,107000,petrol,automatic,9555,6,Tracker
+Tracker,2023,45000,petrol,automatic,13800,3,Tracker
+Tracker,2023,57000,petrol,automatic,13900,3,Tracker
+Tracker,2024,31000,petrol,automatic,14500,2,Tracker
+Tracker,2019,93000,gas,automatic,8950,7,Tracker
+Tracker,2019,85000,petrol,automatic,9300,7,Tracker
+Tracker,2020,98000,gas,automatic,10700,6,Tracker
+Tracker,2023,73000,gas,automatic,12499,3,Tracker
+Tracker,2021,78900,petrol,automatic,14462,5,Tracker
+Tracker,2019,60000,petrol,automatic,10200,7,Tracker
+Tracker,2024,60000,petrol,automatic,14500,2,Tracker
+Tracker,2019,78000,petrol,manual,10700,7,Tracker
+Tracker,2019,47000,petrol,automatic,9950,7,Tracker
+Tracker,2019,124000,petrol,automatic,10500,7,Tracker
+Tracker,2018,90000,gas,automatic,10300,8,Tracker
+Tracker,2019,109000,petrol,manual,9000,7,Tracker
+Tracker,2023,38500,petrol,automatic,14500,3,Tracker
+Tracker,2019,131852,gas,automatic,11000,7,Tracker
+Tracker,2019,310000,gas,manual,8264,7,Tracker
+Tracker,2023,42000,petrol,automatic,13000,3,Tracker
+Tracker,2023,32000,petrol,automatic,13200,3,Tracker
+Epica,2010,281000,petrol,automatic,6700,16,Epica
+Epica,2009,199300,gas,automatic,6500,17,Epica
+Epica,2011,380000,petrol,automatic,6500,15,Epica
+Epica,2010,170000,petrol,automatic,5300,16,Epica
+Epica,2009,410000,petrol,manual,5950,17,Epica
+Epica,2010,117000,petrol,automatic,10000,16,Epica
+Epica,2010,200000,petrol,automatic,5900,16,Epica
+Epica,2011,210000,petrol,manual,5500,15,Epica
+Epica,2010,310000,petrol,manual,4000,16,Epica
+Epica,2011,165000,petrol,automatic,7437,15,Epica
+Epica,2010,120000,gas,automatic,6500,16,Epica
+Epica,2008,227000,gas,automatic,4800,18,Epica
+Epica,2011,300000,petrol,manual,6000,15,Epica
+Epica,2010,90000,petrol,automatic,6000,16,Epica
+Epica,2011,200000,petrol,automatic,6800,15,Epica
+Epica,2008,777777,petrol,manual,3900,18,Epica
+Epica,2011,210880,petrol,automatic,6550,15,Epica
+Epica,2008,410000,petrol,automatic,4900,18,Epica
+Epica,2008,253000,petrol,manual,5650,18,Epica
+Epica,2008,274000,petrol,manual,4500,18,Epica
+Epica,2011,221000,gas,manual,5600,15,Epica
+Epica,2010,217000,petrol,automatic,7500,16,Epica
+Epica,2011,400000,gas,automatic,6300,15,Epica
+Epica,2010,270000,petrol,automatic,5700,16,Epica
+Epica,2010,198000,petrol,automatic,6300,16,Epica
+Epica,2007,679000,petrol,automatic,3450,19,Epica
+Epica,2010,227000,gas,automatic,7886,16,Epica
+Epica,2011,204000,petrol,automatic,7000,15,Epica
+Epica,2011,375000,petrol,automatic,4650,15,Epica
+Epica,2008,200000,petrol,automatic,7000,18,Epica
+Epica,2011,205000,petrol,manual,4950,15,Epica
+Epica,2011,361441,petrol,manual,6800,15,Epica
+Epica,2011,176000,gas,manual,5500,15,Epica
+Epica,2008,337000,petrol,manual,4500,18,Epica
+Epica,2008,350000,gas,automatic,5400,18,Epica
+Epica,2010,300000,petrol,automatic,6033,16,Epica
+Epica,2010,288000,petrol,manual,5000,16,Epica
+Epica,2007,390000,petrol,automatic,6500,19,Epica
+Cobalt,2018,116000,petrol,automatic,8300,8,Cobalt
+Cobalt,2023,40065,petrol,automatic,10000,3,Cobalt
+Cobalt,2024,41000,petrol,automatic,10000,2,Cobalt
+Cobalt,2017,190000,gas,automatic,6900,9,Cobalt
+Cobalt,2015,138000,petrol,manual,6200,11,Cobalt
+Cobalt,2025,43000,petrol,automatic,11000,1,Cobalt
+Cobalt,2025,17000,petrol,automatic,11569,1,Cobalt
+Gentra,2022,33000,petrol,automatic,12000,4,Gentra
+Gentra,2019,300000,petrol,manual,7200,7,Gentra
+Gentra,2023,75000,petrol,automatic,12000,3,Gentra
+Spark,2014,253000,petrol,automatic,3800,12,Spark
+Spark,2019,245000,gas,automatic,6300,7,Spark
+Spark,2015,81000,petrol,manual,4750,11,Spark
+Spark,2018,49000,petrol,automatic,7500,8,Spark
+Spark,2018,448000,petrol,manual,4600,8,Spark
+Spark,2022,51000,petrol,automatic,8100,4,Spark
+Gentra,2021,57000,petrol,automatic,11500,5,Gentra
+Gentra,2016,224000,gas,manual,6200,10,Gentra
+Gentra,2023,41000,petrol,manual,9200,3,Gentra
+Gentra,2023,44000,gas,manual,9800,3,Gentra
+Onix,2023,22000,petrol,automatic,12200,3,Onix
+Captiva,2011,178000,gas,automatic,9500,15,Captiva
+Captiva,2015,145000,petrol,automatic,9800,11,Captiva
+Captiva,2015,125000,gas,automatic,12000,11,Captiva
+Captiva,2013,135000,petrol,automatic,11500,13,Captiva
+Captiva,2018,87000,petrol,automatic,16500,8,Captiva
+Epica,2011,406000,gas,automatic,6800,15,Epica
+Epica,2011,490000,gas,manual,4600,15,Epica
+Epica,2008,213000,petrol,automatic,5300,18,Epica
+Epica,2008,193000,petrol,manual,6000,18,Epica
+Matiz,2011,284000,gas,manual,3000,15,Matiz
+Matiz,2012,150000,petrol,manual,3000,14,Matiz
+Matiz,2008,240000,petrol,manual,2150,18,Matiz
+Tracker,2024,90000,petrol,automatic,14900,2,Tracker
+Nexia 3,2020,97000,petrol,manual,6900,6,Nexia
+Nexia 3,2019,170000,gas,manual,7000,7,Nexia
+Nexia 3,2021,250000,gas,manual,5890,5,Nexia
+Nexia 3,2020,112000,gas,manual,7200,6,Nexia
+Nexia 3,2018,210000,petrol,automatic,8000,8,Nexia
+Nexia 3,2018,467000,petrol,manual,5300,8,Nexia
+Cobalt,2023,106000,petrol,automatic,10000,3,Cobalt
+Cobalt,2025,36000,petrol,automatic,11000,1,Cobalt
+Cobalt,2025,110000,petrol,automatic,10600,1,Cobalt
+Cobalt,2023,105000,petrol,automatic,9500,3,Cobalt
+Cobalt,2025,45000,petrol,automatic,11300,1,Cobalt
+Cobalt,2021,87000,petrol,manual,8429,5,Cobalt
+Gentra,2023,104000,gas,automatic,11800,3,Gentra
+Gentra,2015,2500,gas,manual,6500,11,Gentra
+Gentra,2023,72000,petrol,automatic,10500,3,Gentra
+Spark,2018,183000,petrol,automatic,7000,8,Spark
+Spark,2015,148000,petrol,manual,5500,11,Spark
+Spark,2012,180000,petrol,automatic,4850,14,Spark
+Spark,2017,370000,petrol,automatic,6150,9,Spark
+BYD Chazor,2023,63000,hybrid,automatic,18346,3,BYD
+BYD Yuan Plus,2023,101000,electric,automatic,17500,3,BYD
+BYD Yuan UP,2025,45000,electric,automatic,20990,1,BYD
+BYD Han,2023,30000,electric,automatic,28500,3,BYD
+BYD Yuan Plus,2023,102000,electric,automatic,19300,3,BYD
+BYD Yuan UP,2026,5,electric,automatic,22900,0,BYD
+BYD Chazor,2023,90000,hybrid,automatic,17000,3,BYD
+BYD Song Pro,2024,38800,hybrid,automatic,21500,2,BYD
+BYD Song Plus,2025,19000,hybrid,automatic,26500,1,BYD
+BYD Song Plus,2025,36000,electric,automatic,30000,1,BYD
+BYD Song Plus,2026,7700,hybrid,automatic,30300,0,BYD
+BYD Chazor,2023,63000,hybrid,automatic,19007,3,BYD
+BYD Song Plus,2025,19000,electric,automatic,29500,1,BYD
+BYD Song Plus,2024,37522,petrol,automatic,24900,2,BYD
+BYD Yuan UP,2025,13500,electric,automatic,21600,1,BYD
+BYD Song Plus,2024,72000,hybrid,automatic,24200,2,BYD
+BYD Song Pro,2024,50000,hybrid,automatic,19800,2,BYD
+BYD Chazor,2024,36000,hybrid,automatic,17200,2,BYD
+BYD Atto 8,2026,152,hybrid,automatic,43782,0,BYD
+BYD Qin L,2025,1200,electric,automatic,25200,1,BYD
+BYD Chazor,2023,40000,hybrid,automatic,19833,3,BYD
+BYD Song Plus,2023,49000,hybrid,automatic,21200,3,BYD
+BYD Han,2026,535,electric,automatic,29000,0,BYD
+BYD Song Plus,2024,20000,hybrid,automatic,25500,2,BYD
+BYD Song Pro,2024,50000,hybrid,automatic,20700,2,BYD
+BYD Song Pro,2025,32000,hybrid,automatic,19800,1,BYD
+BYD Song Pro,2024,66000,hybrid,automatic,18900,2,BYD
+BYD Song Plus,2023,121500,electric,automatic,23000,3,BYD
+BYD Tang,2023,65000,electric,automatic,29999,3,BYD
+BYD Song Plus,2024,27000,electric,automatic,28000,2,BYD
+BYD Song Plus,2023,44700,hybrid,automatic,22200,3,BYD
+BYD Song Plus,2026,26000,hybrid,automatic,26300,0,BYD
+BYD Yuan UP,2025,22000,electric,automatic,21600,1,BYD
+BYD Song Plus,2026,14000,hybrid,automatic,28000,0,BYD
+BYD Song Plus,2024,33000,hybrid,automatic,27000,2,BYD
+Kia Sonet,2024,40000,petrol,automatic,14200,2,Kia
+Kia Sonet,2025,18400,petrol,automatic,15400,1,Kia
+Kia Sonet,2024,16800,petrol,automatic,15500,2,Kia
+Kia Sonet,2024,26000,gas,automatic,15000,2,Kia
+Kia Sonet,2025,650,gas,automatic,16400,1,Kia
+Kia Sonet,2025,31000,petrol,automatic,13800,1,Kia
+Kia Sonet,2026,1000,petrol,automatic,1200,0,Kia
+Kia Sonet,2026,17000,petrol,automatic,16555,0,Kia
+Kia Sonet,2024,6000,petrol,automatic,15500,2,Kia
+Kia Sonet,2025,7687,petrol,automatic,16800,1,Kia
+Kia Sonet,2025,23000,petrol,automatic,5000,1,Kia
+Kia Sonet,2025,14800,petrol,automatic,13900,1,Kia
+Kia Sonet,2024,15000,petrol,automatic,13200,2,Kia
+Kia Sonet,2024,73000,petrol,manual,13500,2,Kia
+Kia Sonet,2024,38000,petrol,automatic,14800,2,Kia
+Kia Sonet,2024,54000,petrol,automatic,13400,2,Kia
+Kia Sonet,2025,10000,petrol,automatic,15250,1,Kia
+Kia Sonet,2025,11993,petrol,automatic,14000,1,Kia
+Kia Sonet,2024,43500,petrol,automatic,13250,2,Kia
+Kia K5,2024,42633,petrol,automatic,28500,2,Kia
+Kia K5,2022,84000,petrol,automatic,20000,4,Kia
+Kia K5,2021,85000,petrol,automatic,20000,5,Kia
+Kia K5,2025,2000,hybrid,automatic,39000,1,Kia
+Kia K5,2022,49500,gas,automatic,22850,4,Kia
+Kia K5,2023,51000,petrol,automatic,28000,3,Kia
+Kia K5,2025,22500,petrol,automatic,27700,1,Kia
+Kia K5,2023,23500,petrol,automatic,23000,3,Kia
+Kia K5,2023,35000,petrol,automatic,22500,3,Kia
+Kia K5,2022,93000,petrol,automatic,18300,4,Kia
+Kia K5,2022,64000,petrol,automatic,20500,4,Kia
+Kia K5,2024,41000,petrol,automatic,17900,2,Kia
+Kia K5,2023,28500,petrol,automatic,23000,3,Kia
+Kia K5,2023,32000,petrol,automatic,27500,3,Kia
+Kia K5,2023,51000,petrol,automatic,19000,3,Kia
+Kia K5,2021,52000,petrol,automatic,22000,5,Kia
+Kia K5,2023,24000,petrol,automatic,22200,3,Kia
+Kia K5,2021,75000,petrol,automatic,20500,5,Kia
+Kia K5,2023,51000,petrol,automatic,19300,3,Kia
+Kia Sorento,2024,32000,petrol,automatic,50000,2,Kia
+Kia Sorento,2021,57000,petrol,automatic,30000,5,Kia
+Kia Sorento,2025,20000,petrol,automatic,40500,1,Kia
+Kia Sorento,2022,66000,petrol,automatic,26000,4,Kia
+Kia Sorento,2022,78000,petrol,automatic,25500,4,Kia
+Kia Sorento,2024,18000,petrol,automatic,42200,2,Kia
+Kia Sorento,2024,12362,petrol,automatic,39000,2,Kia
+Kia Sorento,2024,14000,petrol,automatic,49000,2,Kia
+Kia Sorento,2023,25000,hybrid,automatic,29100,3,Kia
+Kia Sorento,2023,43500,petrol,automatic,29000,3,Kia
+Kia Sorento,2023,115000,petrol,automatic,25500,3,Kia
+Kia Sorento,2023,96000,petrol,automatic,28500,3,Kia
+Kia Sorento,2024,42000,petrol,automatic,44500,2,Kia
+Kia Sorento,2024,24000,petrol,automatic,46000,2,Kia
+Kia Sorento,2022,18000,petrol,automatic,30900,4,Kia
+Kia Sorento,2024,52000,petrol,automatic,38000,2,Kia
+Kia Sorento,2022,45000,petrol,automatic,26900,4,Kia
+Kia Sorento,2018,57000,petrol,automatic,25000,8,Kia
+Kia Sorento,2023,95000,gas,automatic,24900,3,Kia
+Kia Sorento,2022,55000,petrol,automatic,31500,4,Kia
+Kia Sportage,2023,48000,petrol,automatic,23000,3,Kia
+Kia Sportage,2022,60000,petrol,automatic,25200,4,Kia
+Kia Sportage,2022,88000,petrol,automatic,22800,4,Kia
+Kia Sportage,2013,200000,diesel,automatic,8500,13,Kia
+Kia Sportage,2023,156000,petrol,automatic,18000,3,Kia
+Kia Sportage,2025,30000,petrol,automatic,25500,1,Kia
+Kia Sportage,2023,70000,petrol,automatic,22900,3,Kia
+Kia Sportage,2024,30000,gas,automatic,25600,2,Kia
+Kia Sportage,2023,62000,petrol,automatic,22300,3,Kia
+Kia Sportage,2023,67000,petrol,automatic,24000,3,Kia
+Kia Sportage,2024,7800,petrol,automatic,31500,2,Kia
+Kia Sportage,2023,100000,petrol,automatic,18500,3,Kia
+Kia Sportage,2023,63500,gas,automatic,20400,3,Kia
+Kia Sportage,2022,35500,petrol,automatic,20200,4,Kia
+Kia Sportage,2024,33000,petrol,automatic,23800,2,Kia
+Kia Sportage,1998,300000,diesel,manual,3750,28,Kia
+Kia Sportage,2023,84000,petrol,automatic,19900,3,Kia
+Kia Sportage,2023,30000,petrol,automatic,26100,3,Kia
+Kia Sportage,2022,88000,petrol,automatic,25000,4,Kia
+Kia Sportage,2023,84000,petrol,automatic,28500,3,Kia
+Kia Carnival,2023,40700,petrol,automatic,31300,3,Kia
+Kia Carnival,2023,14000,petrol,automatic,39300,3,Kia
+Kia Carnival,2018,175000,gas,automatic,16000,8,Kia
+Kia Carnival,2021,82000,petrol,automatic,33500,5,Kia
+Kia Carnival,2006,102000,petrol,automatic,6500,20,Kia
+Kia Carnival,2023,131000,petrol,automatic,24400,3,Kia
+Kia Carnival,2006,340000,diesel,automatic,5000,20,Kia
+Kia Carnival,2021,139000,petrol,automatic,24750,5,Kia
+Kia Carnival,2023,19823,petrol,automatic,27900,3,Kia
+Kia Carnival,2022,43915,petrol,automatic,43990,4,Kia
+Kia Carnival,2019,75500,diesel,automatic,25000,7,Kia
+Kia Carnival,2021,115000,diesel,automatic,28000,5,Kia
+Kia Carnival,2019,178000,diesel,automatic,18000,7,Kia
+Kia Carnival,2026,1000,hybrid,automatic,56000,0,Kia
+Kia Carnival,2015,280000,diesel,automatic,14500,11,Kia
+Kia Carnival,2006,32000,diesel,automatic,5700,20,Kia
+Kia Carnival,2021,38000,gas,automatic,31300,5,Kia
+Kia Carnival,2021,175000,petrol,automatic,25000,5,Kia
+Kia Carnival,2023,130000,petrol,automatic,23900,3,Kia
+Kia Seltos,2025,42000,petrol,automatic,19500,1,Kia
+Kia Seltos,2024,45000,petrol,automatic,18400,2,Kia
+Kia Seltos,2024,30000,petrol,automatic,20500,2,Kia
+Kia Seltos,2024,19000,petrol,automatic,21500,2,Kia
+Kia Seltos,2021,53000,petrol,automatic,16500,5,Kia
+Kia Seltos,2024,36000,petrol,automatic,19500,2,Kia
+Kia Seltos,2021,36000,petrol,automatic,16500,5,Kia
+Kia Seltos,2023,34000,petrol,automatic,18200,3,Kia
+Kia Seltos,2023,42000,petrol,automatic,18700,3,Kia
+Kia Seltos,2023,59800,petrol,automatic,20450,3,Kia
+Kia Seltos,2023,32500,petrol,automatic,18700,3,Kia
+Kia Seltos,2023,33000,petrol,automatic,19900,3,Kia
+Kia Seltos,2023,53000,gas,automatic,18800,3,Kia
+Kia Seltos,2023,31000,petrol,automatic,21900,3,Kia
+Kia Seltos,2023,31000,petrol,automatic,21500,3,Kia
+Kia Seltos,2023,46000,petrol,automatic,18500,3,Kia
+Kia Seltos,2021,90000,petrol,automatic,16000,5,Kia
+Kia Seltos,2021,56000,petrol,automatic,18000,5,Kia
+Kia Seltos,2023,60000,petrol,automatic,21000,3,Kia
+Kia Seltos,2023,20000,petrol,automatic,22000,3,Kia
+Kia K8,2026,5000,petrol,automatic,57000,0,Kia
+Kia K8,2024,38000,petrol,automatic,38600,2,Kia
+Kia K8,2023,36000,petrol,automatic,33500,3,Kia
+Kia K8,2023,70000,gas,automatic,30500,3,Kia
+Kia K8,2023,60000,petrol,automatic,29900,3,Kia
+Kia K8,2022,71000,petrol,automatic,28200,4,Kia
+Kia K8,2023,60000,petrol,automatic,29500,3,Kia
+Kia K8,2023,32658,petrol,automatic,32000,3,Kia
+Kia K8,2024,27500,petrol,automatic,37990,2,Kia
+Kia K8,2022,63550,petrol,automatic,29850,4,Kia
+Kia K8,2023,61000,petrol,automatic,32000,3,Kia
+Kia K8,2025,17000,hybrid,automatic,37900,1,Kia
+Kia K8,2022,73000,petrol,automatic,29800,4,Kia
+Kia K8,2023,27000,petrol,automatic,32900,3,Kia
+Kia K8,2022,27007,hybrid,automatic,27792,4,Kia
+Kia K8,2024,39000,petrol,automatic,35000,2,Kia
+Kia K8,2023,113000,petrol,automatic,29900,3,Kia
+Kia K8,2023,60000,petrol,automatic,29450,3,Kia
+Kia K8,2023,65000,petrol,automatic,31000,3,Kia
+Kia K8,2022,60000,petrol,automatic,25000,4,Kia
+Hyundai Tucson,2020,22000,petrol,automatic,23000,6,Hyundai
+Hyundai Tucson,2022,30600,petrol,automatic,24000,4,Hyundai
+Hyundai Tucson,2023,39000,gas,automatic,24900,3,Hyundai
+Hyundai Tucson,2013,200000,petrol,automatic,9500,13,Hyundai
+Hyundai Tucson,2022,37000,petrol,automatic,18500,4,Hyundai
+Hyundai Tucson,2005,173000,gas,automatic,8300,21,Hyundai
+Hyundai Tucson,2007,297000,gas,manual,7000,19,Hyundai
+Hyundai Tucson,2025,39000,petrol,automatic,26400,1,Hyundai
+Hyundai Tucson,2016,192000,petrol,automatic,14500,10,Hyundai
+Hyundai Tucson,2008,250000,petrol,manual,7500,18,Hyundai
+Hyundai Tucson,2020,185000,petrol,automatic,5000,6,Hyundai
+Hyundai Tucson,2008,500000,petrol,automatic,7500,18,Hyundai
+Hyundai Tucson,2019,70000,petrol,automatic,17000,7,Hyundai
+Hyundai Tucson,2022,70000,petrol,automatic,22000,4,Hyundai
+Hyundai Tucson,2023,54000,gas,automatic,24500,3,Hyundai
+Hyundai Tucson,2019,69900,petrol,automatic,18500,7,Hyundai
+Hyundai Tucson,2022,61000,petrol,automatic,19200,4,Hyundai
+Hyundai Tucson,2020,84000,petrol,automatic,18000,6,Hyundai
+Hyundai Tucson,2020,95000,petrol,automatic,17100,6,Hyundai
+Hyundai Tucson,2007,243744,petrol,automatic,7000,19,Hyundai
+Hyundai Santa Fe,2022,44000,petrol,automatic,25000,4,Hyundai
+Hyundai Santa Fe,2021,44000,gas,automatic,27800,5,Hyundai
+Hyundai Santa Fe,2020,326000,gas,automatic,18000,6,Hyundai
+Hyundai Santa Fe,2021,48000,petrol,automatic,31000,5,Hyundai
+Hyundai Santa Fe,2022,31000,gas,automatic,29300,4,Hyundai
+Hyundai Santa Fe,2021,108000,gas,automatic,21600,5,Hyundai
+Hyundai Santa Fe,2022,39000,petrol,automatic,30000,4,Hyundai
+Hyundai Santa Fe,2022,26000,petrol,automatic,28000,4,Hyundai
+Hyundai Santa Fe,2021,82000,petrol,automatic,26900,5,Hyundai
+Hyundai Santa Fe,2021,70000,petrol,automatic,24900,5,Hyundai
+Hyundai Santa Fe,2025,18000,petrol,automatic,46000,1,Hyundai
+Hyundai Santa Fe,2020,114000,petrol,automatic,20000,6,Hyundai
+Hyundai Santa Fe,2025,12000,petrol,automatic,55000,1,Hyundai
+Hyundai Santa Fe,2022,64000,petrol,automatic,23000,4,Hyundai
+Hyundai Santa Fe,2023,22000,petrol,automatic,32500,3,Hyundai
+Hyundai Santa Fe,2022,85500,petrol,automatic,28000,4,Hyundai
+Hyundai Santa Fe,2022,38000,petrol,automatic,29000,4,Hyundai
+Hyundai Santa Fe,2018,84322,petrol,automatic,19900,8,Hyundai
+Hyundai Santa Fe,2022,132000,petrol,automatic,26500,4,Hyundai
+Hyundai Santa Fe,2017,97000,petrol,automatic,19900,9,Hyundai
+Hyundai Sonata,1998,285000,petrol,manual,3500,28,Hyundai
+Hyundai Sonata,2025,25400,petrol,automatic,29000,1,Hyundai
+Hyundai Sonata,2019,56000,petrol,automatic,15900,7,Hyundai
+Hyundai Sonata,2025,8800,petrol,automatic,34500,1,Hyundai
+Hyundai Sonata,2025,5000,petrol,automatic,31999,1,Hyundai
+Hyundai Sonata,2006,299000,gas,automatic,7200,20,Hyundai
+Hyundai Sonata,2022,12000,petrol,automatic,27500,4,Hyundai
+Hyundai Sonata,2020,72000,petrol,automatic,16000,6,Hyundai
+Hyundai Sonata,1997,378000,petrol,automatic,2100,29,Hyundai
+Hyundai Sonata,2015,88000,petrol,automatic,16200,11,Hyundai
+Hyundai Sonata,2021,58000,petrol,automatic,21500,5,Hyundai
+Hyundai Sonata,2021,121000,petrol,automatic,18900,5,Hyundai
+Hyundai Sonata,1994,450000,petrol,manual,1000,32,Hyundai
+Hyundai Sonata,2006,313000,gas,automatic,7500,20,Hyundai
+Hyundai Sonata,2022,74000,petrol,automatic,22900,4,Hyundai
+Hyundai Sonata,2015,136000,petrol,automatic,15000,11,Hyundai
+Hyundai Sonata,2020,95000,gas,automatic,15500,6,Hyundai
+Hyundai Sonata,2022,127000,gas,automatic,20900,4,Hyundai
+Hyundai Sonata,2022,50000,petrol,automatic,23000,4,Hyundai
+Hyundai Elantra,2025,62500,petrol,automatic,22000,1,Hyundai
+Hyundai Elantra,2021,125000,petrol,automatic,12900,5,Hyundai
+Hyundai Elantra,2021,80000,petrol,automatic,16000,5,Hyundai
+Hyundai Elantra,2014,57000,petrol,automatic,13500,12,Hyundai
+Hyundai Elantra,2022,60500,petrol,automatic,19500,4,Hyundai
+Hyundai Elantra,2021,26000,petrol,automatic,18000,5,Hyundai
+Hyundai Elantra,2021,177000,gas,automatic,14300,5,Hyundai
+Hyundai Elantra,2021,180000,gas,automatic,13700,5,Hyundai
+Hyundai Elantra,2020,55000,petrol,automatic,14000,6,Hyundai
+Hyundai Elantra,2022,31500,petrol,automatic,22700,4,Hyundai
+Hyundai Elantra,2021,45000,gas,automatic,15500,5,Hyundai
+Hyundai Elantra,2014,40100,petrol,manual,12000,12,Hyundai
+Hyundai Elantra,2021,114000,petrol,automatic,15000,5,Hyundai
+Hyundai Elantra,2021,165000,petrol,automatic,13900,5,Hyundai
+Hyundai Elantra,2014,115000,petrol,manual,12000,12,Hyundai
+Hyundai Elantra,2016,100000,petrol,automatic,13000,10,Hyundai
+Hyundai Elantra,2021,60000,petrol,automatic,16000,5,Hyundai
+Hyundai Elantra,2022,93000,gas,automatic,15150,4,Hyundai
+Hyundai Elantra,2021,55000,gas,automatic,18300,5,Hyundai
+Hyundai Creta,2022,77000,petrol,automatic,16000,4,Hyundai
+Hyundai Creta,2020,135000,gas,automatic,13900,6,Hyundai
+Hyundai Creta,2021,70000,petrol,automatic,15700,5,Hyundai
+Hyundai Creta,2022,42000,petrol,automatic,15500,4,Hyundai
+Hyundai Creta,2022,39000,petrol,automatic,15500,4,Hyundai
+Hyundai Creta,2020,93000,gas,automatic,14000,6,Hyundai
+Hyundai Creta,2020,99000,gas,automatic,14500,6,Hyundai
+Hyundai Creta,2020,64500,petrol,automatic,15600,6,Hyundai
+Hyundai Creta,2020,91000,petrol,automatic,14300,6,Hyundai
+Hyundai Creta,2020,37500,petrol,automatic,14898,6,Hyundai
+Hyundai Creta,2021,135000,petrol,automatic,14500,5,Hyundai
+Hyundai Creta,2020,118450,petrol,automatic,16000,6,Hyundai
+Hyundai Creta,2020,153000,petrol,automatic,12500,6,Hyundai
+Hyundai Creta,2021,86300,gas,automatic,15300,5,Hyundai
+Hyundai Creta,2020,160000,petrol,automatic,13000,6,Hyundai
+Hyundai Creta,2021,99000,petrol,automatic,16400,5,Hyundai
+Hyundai Creta,2022,66000,petrol,automatic,16000,4,Hyundai
+Hyundai Creta,2021,105000,petrol,automatic,14400,5,Hyundai
+Hyundai Creta,2020,69000,petrol,automatic,15000,6,Hyundai
+Hyundai Creta,2020,45000,petrol,automatic,18500,6,Hyundai
+Hyundai Accent,2015,136000,petrol,automatic,8200,11,Hyundai
+Hyundai Accent,2011,160000,petrol,automatic,8000,15,Hyundai
+Hyundai Accent,2020,71000,petrol,automatic,16299,6,Hyundai
+Hyundai Accent,2012,198000,petrol,automatic,8500,14,Hyundai
+Hyundai Accent,2015,130000,petrol,automatic,8600,11,Hyundai
+Hyundai Accent,2020,115000,gas,automatic,13200,6,Hyundai
+Hyundai Accent,2020,25500,petrol,automatic,22000,6,Hyundai
+Hyundai Accent,2015,135000,petrol,automatic,8800,11,Hyundai
+Hyundai Accent,2013,194000,petrol,automatic,9000,13,Hyundai
+Hyundai Accent,2014,98000,petrol,automatic,10500,12,Hyundai
+Hyundai Accent,2015,205677,petrol,manual,8000,11,Hyundai
+Hyundai Accent,2015,195000,petrol,automatic,9300,11,Hyundai
+Hyundai Accent,2011,170000,petrol,automatic,10000,15,Hyundai
+Hyundai Accent,2015,75000,gas,manual,11000,11,Hyundai
+Hyundai Accent,2011,191000,petrol,automatic,9000,15,Hyundai
+Hyundai Accent,2011,225000,petrol,automatic,7500,15,Hyundai
+Hyundai Accent,2015,114500,gas,automatic,14000,11,Hyundai
+Hyundai Accent,2020,90000,gas,automatic,15000,6,Hyundai
+Hyundai Accent,2020,82000,petrol,automatic,18200,6,Hyundai
+Hyundai Palisade,2026,10700,hybrid,automatic,64900,0,Hyundai
+Hyundai Palisade,2026,5000,hybrid,automatic,71900,0,Hyundai
+Hyundai Palisade,2024,46353,petrol,automatic,30144,2,Hyundai
+Hyundai Palisade,2024,26000,petrol,automatic,49000,2,Hyundai
+Hyundai Palisade,2024,23000,petrol,automatic,53000,2,Hyundai
+Hyundai Palisade,2022,88000,gas,automatic,32300,4,Hyundai
+Hyundai Palisade,2022,114000,petrol,automatic,48000,4,Hyundai
+Hyundai Palisade,2025,12000,petrol,automatic,50000,1,Hyundai
+Hyundai Palisade,2025,12000,petrol,automatic,62700,1,Hyundai
+Hyundai Palisade,2022,35000,petrol,automatic,44000,4,Hyundai
+Hyundai Palisade,2026,3000,petrol,automatic,66000,0,Hyundai
+Hyundai Palisade,2026,22000,hybrid,automatic,16000,0,Hyundai
+Hyundai Palisade,2025,9000,hybrid,automatic,82000,1,Hyundai
+Hyundai Palisade,2025,50,hybrid,automatic,75000,1,Hyundai
+Hyundai Palisade,2022,67000,gas,automatic,49900,4,Hyundai
+Hyundai Palisade,2026,2000,hybrid,automatic,68000,0,Hyundai
+Hyundai Palisade,2025,800,hybrid,automatic,75000,1,Hyundai
+Hyundai Palisade,2026,50,petrol,automatic,69000,0,Hyundai
+Hyundai Palisade,2020,42000,petrol,automatic,62000,6,Hyundai
+Hyundai Palisade,2022,21000,petrol,automatic,59990,4,Hyundai
+Hyundai Porter,2023,21603,electric,automatic,18200,3,Hyundai
+Hyundai Porter,2010,307000,diesel,manual,12000,16,Hyundai
+Hyundai Porter,2013,400000,gas,manual,14000,13,Hyundai
+Hyundai Porter,2020,98000,electric,automatic,22900,6,Hyundai
+Hyundai Porter,2017,200000,gas,manual,18500,9,Hyundai
+Hyundai Porter,2011,277000,gas,manual,14000,15,Hyundai
+Hyundai Porter,2012,341000,gas,manual,12800,14,Hyundai
+Hyundai Porter,2012,600000,gas,manual,13500,14,Hyundai
+Hyundai Porter,2014,270000,gas,manual,15200,12,Hyundai
+Hyundai Porter,2014,280000,diesel,manual,15800,12,Hyundai
+Hyundai Porter,2012,320000,gas,manual,15000,14,Hyundai
+Hyundai Porter,2005,429000,gas,manual,11800,21,Hyundai
+Hyundai Porter,2008,386000,gas,manual,12000,18,Hyundai
+Hyundai Porter,2011,2000,gas,manual,15500,15,Hyundai
+Hyundai Porter,2016,195581,diesel,manual,23000,10,Hyundai
+Hyundai Porter,2015,290000,gas,manual,15200,11,Hyundai
+Hyundai Porter,2007,200000,gas,manual,10000,19,Hyundai
+Zeekr 001,2024,26000,electric,automatic,42500,2,Zeekr
+Zeekr 001,2025,3000,electric,automatic,50500,1,Zeekr
+Zeekr 001,2023,68000,electric,automatic,35000,3,Zeekr
+Zeekr 001,2022,108000,electric,automatic,27500,4,Zeekr
+Zeekr 001,2023,49500,electric,automatic,32999,3,Zeekr
+Zeekr 001,2025,8200,electric,automatic,46300,1,Zeekr
+Zeekr 001,2023,12000,electric,automatic,37999,3,Zeekr
+Zeekr 001,2023,51000,electric,automatic,35000,3,Zeekr
+Zeekr 001,2025,3000,electric,automatic,49500,1,Zeekr
+Zeekr 001,2025,7500,electric,automatic,49000,1,Zeekr
+Zeekr 001,2025,4,electric,automatic,54000,1,Zeekr
+Zeekr 001,2024,37000,electric,automatic,41900,2,Zeekr
+Zeekr 001,2024,24500,electric,automatic,44500,2,Zeekr
+Zeekr 001,2023,51000,electric,automatic,40500,3,Zeekr
+Zeekr 001,2024,36000,electric,automatic,41900,2,Zeekr
+Zeekr 001,2025,24000,electric,automatic,42900,1,Zeekr
+Zeekr 001,2023,1400,electric,automatic,65000,3,Zeekr
+Zeekr 001,2025,260,electric,automatic,40000,1,Zeekr
+Zeekr 001,2025,2,electric,automatic,40000,1,Zeekr
+Zeekr 001,2025,2000,electric,automatic,49500,1,Zeekr
+Zeekr 007,2024,33000,electric,automatic,33900,2,Zeekr
+Zeekr 007,2024,32000,electric,automatic,36000,2,Zeekr
+Zeekr 007,2024,32500,electric,automatic,32900,2,Zeekr
+Zeekr 007,2024,33000,electric,automatic,28800,2,Zeekr
+Zeekr 007,2025,19000,electric,automatic,43500,1,Zeekr
+Zeekr 007,2024,58000,electric,automatic,28500,2,Zeekr
+Zeekr 007,2024,14000,electric,automatic,38500,2,Zeekr
+Zeekr 007,2024,16000,electric,automatic,37800,2,Zeekr
+Zeekr 007,2024,26500,electric,automatic,38000,2,Zeekr
+Zeekr 007,2024,23000,electric,automatic,32800,2,Zeekr
+Zeekr 007,2025,24000,electric,automatic,36500,1,Zeekr
+Zeekr 007,2024,32000,electric,automatic,35200,2,Zeekr
+Zeekr 007,2024,33000,electric,automatic,29000,2,Zeekr
+Zeekr 007,2025,22460,electric,automatic,36500,1,Zeekr
+Zeekr 007,2024,15000,electric,automatic,37980,2,Zeekr
+Zeekr 007,2026,5000,electric,automatic,43500,0,Zeekr
+Zeekr 007,2024,15800,electric,automatic,38700,2,Zeekr
+Zeekr 007,2024,49000,electric,automatic,35900,2,Zeekr
+Zeekr 007,2024,16000,electric,automatic,37980,2,Zeekr
+Zeekr 007,2025,12000,electric,automatic,48000,1,Zeekr
+Zeekr 7X,2025,29000,electric,automatic,48500,1,Zeekr
+Zeekr 7X,2024,18000,electric,automatic,41700,2,Zeekr
+Zeekr 7X,2025,10000,hybrid,automatic,44800,1,Zeekr
+Zeekr 7X,2024,11000,electric,automatic,41000,2,Zeekr
+Zeekr 7X,2024,28000,electric,automatic,41900,2,Zeekr
+Zeekr 7X,2025,14000,electric,automatic,46500,1,Zeekr
+Zeekr 7X,2025,4400,electric,automatic,46900,1,Zeekr
+Zeekr 7X,2024,18000,electric,automatic,41400,2,Zeekr
+Zeekr 7X,2024,20000,electric,automatic,43900,2,Zeekr
+Zeekr 7X,2025,6000,electric,automatic,43500,1,Zeekr
+Zeekr 7X,2025,14000,electric,automatic,45500,1,Zeekr
+Zeekr 7X,2024,18000,electric,automatic,41500,2,Zeekr
+Zeekr 7X,2024,112000,electric,automatic,39000,2,Zeekr
+Zeekr 7X,2026,9300,electric,automatic,60000,0,Zeekr
+Zeekr 7X,2026,8000,electric,automatic,47500,0,Zeekr
+Zeekr 7X,2024,33000,electric,automatic,41800,2,Zeekr
+Zeekr 7X,2025,38000,electric,automatic,39900,1,Zeekr
+Zeekr 7X,2024,33000,electric,automatic,41000,2,Zeekr
+Zeekr 9X,2026,1580,hybrid,automatic,111900,0,Zeekr
+Zeekr 9X,2026,8500,petrol,automatic,102900,0,Zeekr
+Zeekr 9X,2026,25,hybrid,automatic,135000,0,Zeekr
+Zeekr 9X,2025,9500,hybrid,automatic,96000,1,Zeekr
+Zeekr 9X,2025,5500,hybrid,automatic,95000,1,Zeekr
+Zeekr 9X,2025,35000,hybrid,automatic,93500,1,Zeekr
+Zeekr 9X,2025,18800,hybrid,automatic,93500,1,Zeekr
+Zeekr 9X,2025,5000,hybrid,automatic,117000,1,Zeekr
+Zeekr 9X,2026,8000,hybrid,automatic,111000,0,Zeekr
+Zeekr 9X,2026,7000,electric,automatic,84000,0,Zeekr
+Zeekr 9X,2026,1,hybrid,automatic,124500,0,Zeekr
+Zeekr 9X,2026,800,hybrid,automatic,122000,0,Zeekr
+Zeekr 9X,2026,6000,petrol,automatic,113000,0,Zeekr
+Zeekr 9X,2025,5050,hybrid,automatic,102000,1,Zeekr
+Zeekr 9X,2026,25,hybrid,automatic,114000,0,Zeekr
+Zeekr 9X,2026,15000,hybrid,automatic,101000,0,Zeekr
+Zeekr 9X,2026,500,hybrid,automatic,117900,0,Zeekr
+Zeekr 9X,2025,8000,hybrid,automatic,95500,1,Zeekr
+Zeekr 9X,2025,5000,hybrid,automatic,96000,1,Zeekr
+Zeekr 9X,2026,500,hybrid,automatic,118500,0,Zeekr
+LI L6,2025,10000,hybrid,automatic,44000,1,LI
+LI L6,2024,30000,hybrid,automatic,40000,2,LI
+LI L6,2025,950,hybrid,automatic,45000,1,LI
+LI L6,2025,1000,hybrid,automatic,45000,1,LI
+LI L6,2024,62000,hybrid,automatic,37900,2,LI
+LI L6,2024,38000,hybrid,automatic,42000,2,LI
+LI L6,2025,11500,hybrid,automatic,44500,1,LI
+LI L6,2024,29000,hybrid,automatic,37950,2,LI
+LI L6,2024,60000,hybrid,automatic,38000,2,LI
+LI L6,2026,15000,hybrid,automatic,44500,0,LI
+LI L6,2025,14000,hybrid,automatic,44500,1,LI
+LI L6,2024,46000,hybrid,automatic,40400,2,LI
+LI L6,2025,11000,hybrid,automatic,42900,1,LI
+LI L6,2024,38800,hybrid,automatic,40500,2,LI
+LI L6,2024,15000,hybrid,automatic,44000,2,LI
+LI L6,2025,700,electric,automatic,49000,1,LI
+LI L6,2025,9000,hybrid,automatic,44200,1,LI
+LI L6,2025,40000,petrol,automatic,12500,1,LI
+LI L6,2025,10000,hybrid,automatic,45200,1,LI
+LI L6,2024,5800,hybrid,automatic,42100,2,LI
+LI L7,2025,13700,hybrid,automatic,55000,1,LI
+LI L7,2026,700,hybrid,automatic,64999,0,LI
+LI L7,2023,43000,hybrid,automatic,38300,3,LI
+LI L7,2023,45000,hybrid,automatic,38200,3,LI
+LI L7,2023,28000,hybrid,automatic,38900,3,LI
+LI L7,2025,33500,hybrid,automatic,54700,1,LI
+LI L7,2025,30000,hybrid,automatic,52850,1,LI
+LI L7,2025,6000,hybrid,automatic,55200,1,LI
+LI L7,2025,150,hybrid,automatic,58500,1,LI
+LI L7,2024,38000,hybrid,automatic,49900,2,LI
+LI L7,2026,1,hybrid,automatic,49800,0,LI
+LI L7,2024,40000,hybrid,automatic,47500,2,LI
+LI L7,2024,56000,hybrid,automatic,47200,2,LI
+LI L7,2026,15700,hybrid,automatic,57500,0,LI
+LI L7,2024,57000,hybrid,automatic,42300,2,LI
+LI L7,2024,29000,electric,automatic,19500,2,LI
+LI L7,2024,57000,hybrid,automatic,42900,2,LI
+LI L7,2025,34000,hybrid,automatic,50000,1,LI
+LI L7,2023,38500,hybrid,automatic,45000,3,LI
+LI L7,2024,23000,hybrid,automatic,50400,2,LI
+LI L9,2025,7500,hybrid,automatic,71500,1,LI
+LI L9,2025,19000,hybrid,automatic,67600,1,LI
+LI L9,2025,30000,hybrid,automatic,64000,1,LI
+LI L9,2024,55000,hybrid,automatic,53300,2,LI
+LI L9,2024,53000,hybrid,automatic,51900,2,LI
+LI L9,2025,4000,hybrid,automatic,66000,1,LI
+LI L9,2023,77000,hybrid,automatic,45900,3,LI
+LI L9,2025,40000,hybrid,automatic,60000,1,LI
+LI L9,2024,24000,hybrid,automatic,51000,2,LI
+LI L9,2023,56000,hybrid,automatic,49500,3,LI
+LI L9,2024,46000,hybrid,automatic,55000,2,LI
+LI L9,2023,44000,hybrid,automatic,52500,3,LI
+LI L9,2026,16000,hybrid,automatic,67900,0,LI
+LI L9,2025,29000,hybrid,automatic,65000,1,LI
+LI L9,2023,41500,hybrid,automatic,55000,3,LI
+LI L9,2024,47595,hybrid,automatic,57000,2,LI
+LI L9,2026,9500,hybrid,automatic,73800,0,LI
+LI L9,2023,71000,hybrid,automatic,48000,3,LI
+LI L9,2023,83000,hybrid,automatic,45000,3,LI
+LI L9,2026,2000,hybrid,automatic,77500,0,LI
